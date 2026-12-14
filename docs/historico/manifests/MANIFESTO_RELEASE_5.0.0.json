@@ -1,0 +1,1221 @@
+{
+  "release": "5.0.0",
+  "project": "MiniTorch",
+  "created_on": "2026-11-24",
+  "source_archive": "04-01-minitorch.rar",
+  "source_archive_sha256": "32a95679459310774561f2253a44f68d8ddcafc30a1ba4f432bd2023720dd41a",
+  "note": "Hashes cover project files in this 5.0.0 source tree, excluding .git metadata, generated caches, build outputs, and this manifest itself. The original extraction manifest remains separate.",
+  "file_count": 242,
+  "files": [
+    {
+      "path": ".editorconfig",
+      "size": 228,
+      "sha256": "0bb52e633c8719ef3c0490e1989d3d524f081134e4ed3f4662924ce491fd1069"
+    },
+    {
+      "path": ".gitattributes",
+      "size": 125,
+      "sha256": "0590e419f3adaf9e276b149227ed6301ad971a147607d4b1e3f8b68afdaa8f38"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "size": 688,
+      "sha256": "0c98d23c3d63108b227399e31ff9c3874ff3cb1b72d5a42a8bc01f62f4f5a5d4"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "size": 28,
+      "sha256": "1f103c6a9dd07cd13a9a6f17ace6b813f47747eb9cb7e00488cb2073caaf91bb"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "size": 642,
+      "sha256": "bffb44953cc4e1c06c21f8a8eb34469a321038f60922566387c446f8e1d4bc02"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "size": 450,
+      "sha256": "2bbe6f646d1eadea3d779c7dfde42bcade6e075b236a301aea062f0783e5a9b5"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "size": 518,
+      "sha256": "78223af9718531431a2399940d2805579e947192f5df0c4ef9368ac53a946b1e"
+    },
+    {
+      "path": ".github/workflows/README.md",
+      "size": 513,
+      "sha256": "8589cb83fe71f19f240075c22f89f8a64a1ba2c05e967c21fd67bd3c56ccaf88"
+    },
+    {
+      "path": ".github/workflows/benchmarks.yml",
+      "size": 736,
+      "sha256": "155cb2bb858aa81713ecd25fbf12258e887b35c9a300adc2ce1ea2df338f28e3"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 5260,
+      "sha256": "46aea3542b437eeffc2d2113e727812ec7df156f11b3bc06ce92ccf784fd3c25"
+    },
+    {
+      "path": ".gitignore",
+      "size": 189,
+      "sha256": "598626afd173593efc21d056144efe37f65d71234e85bb8eaada128e67eb78ee"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "size": 373,
+      "sha256": "dc025776c0262358a1fe9056dd0442891c9e55c671cf607bd9cfcc910459cfde"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 18783,
+      "sha256": "8a06f9802567d2efb4396c7a126e6cd48b8f5b0c78710efeb712a2112c7df7cc"
+    },
+    {
+      "path": "CITATION.cff",
+      "size": 737,
+      "sha256": "4dd4e545d1bf68ba2eb49cf715b9d39f30d6ac1ce952a679b7034fa858054217"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "size": 877,
+      "sha256": "e1b9a5e20a10b36377b9796206dc13cd19961a53c8108b5e85791fbf3cd0ea89"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 3187,
+      "sha256": "990cf077b360e8a3a0719b03faceff05165157e1be3b60911262b7386d8a0cdb"
+    },
+    {
+      "path": "INVENTARIO_ARQUIVO_MINITORCH.json",
+      "size": 4173,
+      "sha256": "b7816e012e578312d202d6be0dd408d7a51a7120eea11a153f85dadc002d0861"
+    },
+    {
+      "path": "LEIA-ME-ENTREGA.md",
+      "size": 3633,
+      "sha256": "868ee54da399facd3f1ea085138ad8cc16faad1c07c394d781d688f18043565f"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1077,
+      "sha256": "b3a880020f7ebf683c6a8f69e29c50195e345cf17bf9a8daeea9a93cdbf16ffa"
+    },
+    {
+      "path": "MANIFEST.in",
+      "size": 292,
+      "sha256": "a3f0f15fcbeb387f94ccf178693dd3d06279e7a3c1b7b6c7c5085bcb9b0800ea"
+    },
+    {
+      "path": "MANIFESTO_SHA256_EXTRACAO.json",
+      "size": 120116,
+      "sha256": "3d0b8126fda3d65731d01e57b1b819c478df84430670e565fc9d8bae1a360c4a"
+    },
+    {
+      "path": "PLANO_MESTRE_DESENVOLVIMENTO_EVOLUCAO.md",
+      "size": 61958,
+      "sha256": "d6cdef9e770010d0d5e148ea0881af63bc2082b8bbe94702ade5a819b6d710d9"
+    },
+    {
+      "path": "README.md",
+      "size": 18549,
+      "sha256": "9879cc02bb132e36d7120adca68337d4a9052f22ddccfd508281bda7f3410730"
+    },
+    {
+      "path": "RELATORIO_BASELINE_MINITORCH.md",
+      "size": 7588,
+      "sha256": "0a52af9762de514e3d7424d2ec6785d5e5186bf3141f2bbe56311f6c924cddc8"
+    },
+    {
+      "path": "RELATORIO_IMPLEMENTACAO_ROADMAP.md",
+      "size": 9817,
+      "sha256": "c4adc3dce11427d3f9ca3e2b34b0be8cd9b5629521d026fdd5cbe549c5a5c7d6"
+    },
+    {
+      "path": "RELATORIO_TESTES_E_COBERTURA_5.0.0.md",
+      "size": 2750,
+      "sha256": "c05936926e6d382d915634e883f077970a30caffbe9b9c5ea990e23a0dbe48e9"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 1252,
+      "sha256": "2de2c06414f193d3ad4bf0aff9b10b3c9f6f85a41beacf3342afbe4ef15d5d46"
+    },
+    {
+      "path": "docs/API.md",
+      "size": 19843,
+      "sha256": "7f353df54903e4bb882e497c5c97a19ca2bf9bac4d7b061480a754493f963847"
+    },
+    {
+      "path": "docs/ARQUITETURA.md",
+      "size": 18031,
+      "sha256": "294539d8ed1df2ee063e45d8611f894da29f6364d90a9f508ff6a14f62060def"
+    },
+    {
+      "path": "docs/ESTABILIDADE.md",
+      "size": 3216,
+      "sha256": "2df6d972cbdafb8296cab65278ef321764f5e92e04a24fa491d271d87231f8ae"
+    },
+    {
+      "path": "docs/MIGRACAO_5.md",
+      "size": 4250,
+      "sha256": "4a2810a3c905615a8b3a02b674810cd9730d7d16acd52fe1b7e46b7a99e2fad7"
+    },
+    {
+      "path": "docs/README.md",
+      "size": 2586,
+      "sha256": "7de8195c67eba9eb4f0ae92b3870f44b7421379c078f795cf6b547ebbe2ab564"
+    },
+    {
+      "path": "docs/SPEC.md",
+      "size": 5791,
+      "sha256": "d70d935e4f541f61bfbf2c91e2d42985c1832d1339645937d1233d0099ae4bc8"
+    },
+    {
+      "path": "docs/SUBGRADIENTS.md",
+      "size": 1526,
+      "sha256": "e80d089e3218f74aac72afdc287436672ccba555f058a1742010dcefe0b63503"
+    },
+    {
+      "path": "docs/TECNOLOGIAS.md",
+      "size": 7804,
+      "sha256": "e8c0d57fdc8323b906796b24eab828b2899c6288331c195be0e15cdb5c98c77a"
+    },
+    {
+      "path": "docs/TUTORIAL.md",
+      "size": 5664,
+      "sha256": "075e701940835d2ca5921ddc717b5f6993e3c9beb08009626a407426b24d9c44"
+    },
+    {
+      "path": "docs/benchmarks/README.md",
+      "size": 1364,
+      "sha256": "3257b981a16ffb9765a7bccd163983bc906eb425ad314ada9f3b8edefea80b6e"
+    },
+    {
+      "path": "docs/benchmarks/baseline-5.0.0-smoke.json",
+      "size": 5701,
+      "sha256": "345add22d010f95c0d1f3faa2dd4ff76af8e376f811af87d942d3e59a302d4b2"
+    },
+    {
+      "path": "docs/guias/01-autograd.md",
+      "size": 4897,
+      "sha256": "a6e554ae8be1d5c392a2b6eee7c20f919fe911a135607cd2660dedf376adb8aa"
+    },
+    {
+      "path": "docs/guias/02-redes-e-treino.md",
+      "size": 5727,
+      "sha256": "b4f0c69c150901dacedc86168244adf789c1c17758d1fbe8972e0fb37f226bc9"
+    },
+    {
+      "path": "docs/guias/03-visao.md",
+      "size": 3577,
+      "sha256": "a7d421f26f856679cd515cad9a1b5ea4fc8cca2e8cb4685bcba20d9c25148c08"
+    },
+    {
+      "path": "docs/guias/04-sequencias-e-texto.md",
+      "size": 3594,
+      "sha256": "8e09b8d644be7dc3f14e89dfed9c32d884fc784a399d943f4b3d73544de254cb"
+    },
+    {
+      "path": "docs/guias/05-modelos-generativos.md",
+      "size": 3110,
+      "sha256": "3a7232a0397de5d13c54fa38c31659c45be8fb743d39a34146975ef43956f030"
+    },
+    {
+      "path": "docs/guias/06-autograd-avancado.md",
+      "size": 2917,
+      "sha256": "f373c44f86fc34c6e37007ff94ea3eb13722c58c97d38293a32d54cb29fd3289"
+    },
+    {
+      "path": "docs/guias/07-probabilidade-fluxos-difusao.md",
+      "size": 3728,
+      "sha256": "0d9534fd359537fe6671e47d4b1aa0fc7eed725d82987f8d60b5423f69c710f7"
+    },
+    {
+      "path": "docs/guias/08-llms-modernos.md",
+      "size": 3350,
+      "sha256": "fea000fbb2f99ff1abfa592d3bfe441d10cd99cd1940f268c1dd4a4e51268f80"
+    },
+    {
+      "path": "docs/guias/09-otimizacao-e-quantizacao.md",
+      "size": 3263,
+      "sha256": "77ee569001da5ace571628b642d626ecfbe032ce3b13374478285b1156b9bbf4"
+    },
+    {
+      "path": "docs/guias/10-grafos-e-reforco.md",
+      "size": 2942,
+      "sha256": "ee0a550060eba43ac827f703f57f4e533e798e904a41ba5d1bd483a9a38f784e"
+    },
+    {
+      "path": "docs/guias/11-explicabilidade-e-ferramentas.md",
+      "size": 4354,
+      "sha256": "b77e1f664178fbc6a281d69db89f4697224236fe83e73cf03c9e25ef048bd46b"
+    },
+    {
+      "path": "docs/planos/PLANO_0.4.md",
+      "size": 6474,
+      "sha256": "edcfb9162538bb6e60ec489b5dcc1d9b9ce30ce36f240bfb11daa817becba66b"
+    },
+    {
+      "path": "docs/referencia/README.md",
+      "size": 2455,
+      "sha256": "89f8c87efb7806414361815a9591535738a760777e7a5a54d8410f48fd7eeea8"
+    },
+    {
+      "path": "docs/referencia/minitorch.adversarial.md",
+      "size": 1329,
+      "sha256": "a32a9ca34479077925f9dfeb24110718df6a7b7189936242a6417f2b03819352"
+    },
+    {
+      "path": "docs/referencia/minitorch.autograd.md",
+      "size": 3684,
+      "sha256": "b4dcaef9d434744049e9974f93858165abab6d10fc570d28d09e6a6d5fa740ea"
+    },
+    {
+      "path": "docs/referencia/minitorch.data.md",
+      "size": 4266,
+      "sha256": "d9e3cdd74c304860952f771ca1630e9383ebd13af4e18472d60529faec28db24"
+    },
+    {
+      "path": "docs/referencia/minitorch.datasets.md",
+      "size": 5502,
+      "sha256": "b10963f93cde15fd6349d1dbee715fc0293a43880d405fa8f75d5da69476ed2f"
+    },
+    {
+      "path": "docs/referencia/minitorch.diffusion.md",
+      "size": 1765,
+      "sha256": "04e0ab9dc947b790980b593974aba8c2a6cb42d541b9a8925d7b73b6ec1763ff"
+    },
+    {
+      "path": "docs/referencia/minitorch.distributions.md",
+      "size": 3930,
+      "sha256": "ee78d992d00535101762146da5f9e3af5816e0f814e2ea6197f6eda2cc30ab9f"
+    },
+    {
+      "path": "docs/referencia/minitorch.explain.md",
+      "size": 2606,
+      "sha256": "6f213f85082160b51c674bbf330192f7ceb7ca4a2fc941d89e105ea066e0b8c1"
+    },
+    {
+      "path": "docs/referencia/minitorch.export.md",
+      "size": 1029,
+      "sha256": "1977fd65ba36f25238406969f25e1c5aee0ba1a9f72c9e0710e7de01d9347db2"
+    },
+    {
+      "path": "docs/referencia/minitorch.flows.md",
+      "size": 887,
+      "sha256": "d327c52b6a844d84b1fb73ed17012a7cd3d6273816a21162124fec3d17b2ad8e"
+    },
+    {
+      "path": "docs/referencia/minitorch.functional.md",
+      "size": 22290,
+      "sha256": "defbf7a5b4c56ac6c7754de5300e1cbf8563f78096264255b922da5377c9895a"
+    },
+    {
+      "path": "docs/referencia/minitorch.md",
+      "size": 11147,
+      "sha256": "a25ae20031ceba0c5e7aad9de97c8d424d547a2ec73681074c163613b1e2f57b"
+    },
+    {
+      "path": "docs/referencia/minitorch.metrics.md",
+      "size": 7826,
+      "sha256": "b20c75d22494bbf92585cc7741e2d455dac738a423c3a419601a59bcf73b6f51"
+    },
+    {
+      "path": "docs/referencia/minitorch.models.md",
+      "size": 4302,
+      "sha256": "9cdbc415f02ff0c41b684189d48515aeb9a938899c3de9ea3518b729863e90ad"
+    },
+    {
+      "path": "docs/referencia/minitorch.nn.graph.md",
+      "size": 2709,
+      "sha256": "ef02e8db578dee3b75b812f9fe3d11cd01b0ab797d3b812361035292b3f20d73"
+    },
+    {
+      "path": "docs/referencia/minitorch.nn.init.md",
+      "size": 3408,
+      "sha256": "c3b4d4991b11b38cc1fc4343ef6886b2b47dd33493af97f19e5877fb390d8a1e"
+    },
+    {
+      "path": "docs/referencia/minitorch.nn.lora.md",
+      "size": 2077,
+      "sha256": "f36bc9cf7c1c761930ab3d925b08b9f6c70f8b3dab418b45bf1100fab7d52c11"
+    },
+    {
+      "path": "docs/referencia/minitorch.nn.md",
+      "size": 26653,
+      "sha256": "160933bcf2c9ce60f203aed7f0015df8ae07b265502545920afbe6d4d54a0826"
+    },
+    {
+      "path": "docs/referencia/minitorch.nn.prune.md",
+      "size": 2373,
+      "sha256": "e3d0333eaf439e0b0fcce2432996ddb36513d989202dbdf27ff8501e7de35a90"
+    },
+    {
+      "path": "docs/referencia/minitorch.nn.utils.md",
+      "size": 1871,
+      "sha256": "8930e804db343be5ae6f2ca7f44b064df3c50127378e7c6dc2301b0fa3e86203"
+    },
+    {
+      "path": "docs/referencia/minitorch.optim.lr_scheduler.md",
+      "size": 5187,
+      "sha256": "4a63a1afb6697646f3e0162b1d18f035341be01b33006c3e453615bd50115f3b"
+    },
+    {
+      "path": "docs/referencia/minitorch.optim.md",
+      "size": 5262,
+      "sha256": "7dfc1ae4169bef126fc5a3461915ffc4bfef342a0d4671ec312d1460dd3de729"
+    },
+    {
+      "path": "docs/referencia/minitorch.optim.swa_utils.md",
+      "size": 1679,
+      "sha256": "61d04ad397b237ff801e1a3d9d654467b7788051e4474f9ff8f25b0ebdb60191"
+    },
+    {
+      "path": "docs/referencia/minitorch.plot.md",
+      "size": 3223,
+      "sha256": "47511d7e9af9f3f67844d9f56d1170310c320fd8c72b2a9d4eef1e42666be7e8"
+    },
+    {
+      "path": "docs/referencia/minitorch.profiler.md",
+      "size": 1410,
+      "sha256": "69a53d6468d4e90efabcf77ca0cbbcf1053dc9154d6ee02b2c8d9a9fc63df624"
+    },
+    {
+      "path": "docs/referencia/minitorch.quantization.md",
+      "size": 6726,
+      "sha256": "3375ab0affb3538d00ecd77f6b04a1d9e619a98593a41cc55065eb3c97d5fcbe"
+    },
+    {
+      "path": "docs/referencia/minitorch.rl.md",
+      "size": 5883,
+      "sha256": "22f5869e293b3583d1d08eb3c9ad0e157297da1c375e9331940698efd3937ef7"
+    },
+    {
+      "path": "docs/referencia/minitorch.serialization.md",
+      "size": 713,
+      "sha256": "2db4f6db1ef2a7fcb4c190df2016e69d9fda9e6286d35c100393d3349e581b41"
+    },
+    {
+      "path": "docs/referencia/minitorch.text.md",
+      "size": 1512,
+      "sha256": "157740aff2a802f3bfdcecf50f8524ca719df48647222e39a6035b8b9c6f7aec"
+    },
+    {
+      "path": "docs/referencia/minitorch.training.md",
+      "size": 3787,
+      "sha256": "1a5cec271f388a36e3ecc8158b762e2e56cd93639b261f4b5de01a766130ab47"
+    },
+    {
+      "path": "docs/referencia/minitorch.transforms.md",
+      "size": 2879,
+      "sha256": "dd122e26bbd833aee01eae9f5072a50b573b197f94a7bd48228eac9dd9cc706e"
+    },
+    {
+      "path": "docs/referencia/minitorch.tune.md",
+      "size": 3073,
+      "sha256": "8d075de8c16f9f0c6dd0330f6b84e91034bb86303e23b81d5883cad67f4a5e2d"
+    },
+    {
+      "path": "docs/referencia/minitorch.utils.checkpoint.md",
+      "size": 907,
+      "sha256": "53f3b36bdb9b2886536ef2ec3180a39e39ead1283591339719eb2a251f968f18"
+    },
+    {
+      "path": "docs/referencia/minitorch.viz.md",
+      "size": 952,
+      "sha256": "8a9b8cff8bd77b0fdaad23399b4b8d3fcb41ab120f20352da0175194d9bc623d"
+    },
+    {
+      "path": "examples/README.md",
+      "size": 3826,
+      "sha256": "ef9e4ac17b59cfa3c7507a84dbb9d931e9021663acfbe40eb6a00b4941961c47"
+    },
+    {
+      "path": "examples/autograd_demo.py",
+      "size": 1701,
+      "sha256": "6cdf29b778a383540f9e20080bdcf55496def751b90240b4b9cf0d188b791652"
+    },
+    {
+      "path": "examples/bandits.py",
+      "size": 1334,
+      "sha256": "02938eec325e045c00c83ec148eadd0da71ddaf28447d6c607558a0968caff35"
+    },
+    {
+      "path": "examples/calibration_metrics.py",
+      "size": 2376,
+      "sha256": "99993e7f1df94592185c194619d4a02461a105874d33b30ccfa8666b25a87c88"
+    },
+    {
+      "path": "examples/char_gpt.py",
+      "size": 2259,
+      "sha256": "e8516b9a7f1e3cde7acbc20a55e204e0b17db902d46cffb65dca498130722707"
+    },
+    {
+      "path": "examples/checkpoint_profiler.py",
+      "size": 2262,
+      "sha256": "d2052c773a4c1de98c711bf86302ded90dcc10be71fbd659e0e2be2757b874bb"
+    },
+    {
+      "path": "examples/custom_function.py",
+      "size": 2601,
+      "sha256": "09a7bb9e57b36ddf497dc2c085ed5bc770cf7f2f282d01c1350008b31765b0bf"
+    },
+    {
+      "path": "examples/diffusion_2d.py",
+      "size": 2128,
+      "sha256": "662bf6fc18934c68d5fb3aca6e8e2fe650400bb7bd6b1a30ccc32580d29c25af"
+    },
+    {
+      "path": "examples/explain_and_attack.py",
+      "size": 3341,
+      "sha256": "8835370709e32ea16d61c01c829a45bc25738ab9ea48c80f01597436f5918f66"
+    },
+    {
+      "path": "examples/export_and_report.py",
+      "size": 3320,
+      "sha256": "c98fc9572a0b0261cbafcfe5e55d11f1d3582cf620b24f7af0c9ccda3e7d08b8"
+    },
+    {
+      "path": "examples/flow_moons.py",
+      "size": 1854,
+      "sha256": "a0e1c91ddf0874fc8b1a16f660d4b57759b15da31a7b086ce87df2e33baea7d0"
+    },
+    {
+      "path": "examples/gan_1d.py",
+      "size": 2384,
+      "sha256": "fd95ce5215d674420049f25779d58d65a863dff751e712b10dd603d0659ee0ee"
+    },
+    {
+      "path": "examples/gin_graph_classification.py",
+      "size": 2348,
+      "sha256": "819e329044b4e39a8c9baa8fbba4815776fe39d45153eabf74e96814139b58d5"
+    },
+    {
+      "path": "examples/gnn_communities.py",
+      "size": 2468,
+      "sha256": "6942203b24e37581754687d3cfc22a66b813b137fa221f198cc2f767b019ab88"
+    },
+    {
+      "path": "examples/hyperparameter_search.py",
+      "size": 2047,
+      "sha256": "8608fbe05fe2ad2a4739c6e40d4818bdea5ecde119d5b0f08ac628d9e2181e1a"
+    },
+    {
+      "path": "examples/linear_regression.py",
+      "size": 1366,
+      "sha256": "e0782aebe579485b64051e0d517808c9fc92a857478d6511ef07cb46db5e9d86"
+    },
+    {
+      "path": "examples/moons_classifier.py",
+      "size": 2135,
+      "sha256": "ea015566b1301f880b2fe6a3f1114bc65f44195afd432923d48eb14cf4318928"
+    },
+    {
+      "path": "examples/optimizers_advanced.py",
+      "size": 3539,
+      "sha256": "dd947747b13a5a9ec7fa9415165725e7fbdb62dbe2339d05af9909cfbaf9e0c3"
+    },
+    {
+      "path": "examples/pruning_demo.py",
+      "size": 2360,
+      "sha256": "20735a5cf0550205ba0157bfb7a15c80ab0d634c14dd509883ded00a6308e8ed"
+    },
+    {
+      "path": "examples/quantization_demo.py",
+      "size": 2204,
+      "sha256": "24402adb06f61b33fefe859b1631e9231707a180751d84b9456819a830d5b618"
+    },
+    {
+      "path": "examples/resnet_shapes.py",
+      "size": 2449,
+      "sha256": "5a8728b217fb76e1dec68612b75399efcb624a0e0262c86cbd24789da92c4fd4"
+    },
+    {
+      "path": "examples/rl_cartpole.py",
+      "size": 1892,
+      "sha256": "9faee7acab8f964089f04bedc4543b728ee136822f72c4280a5d3befc844a068"
+    },
+    {
+      "path": "examples/rl_gridworld.py",
+      "size": 2168,
+      "sha256": "d74aa4ae6f278c9ce00d32f8b4bfe5262a530786e86213d7ea1cb2a691f455d4"
+    },
+    {
+      "path": "examples/rnn_sine.py",
+      "size": 2237,
+      "sha256": "99a14f9dac28f0c417c9ecea33e834aadf81df017f5a8841d1e658ba13793dd3"
+    },
+    {
+      "path": "examples/save_load_checkpoint.py",
+      "size": 2361,
+      "sha256": "fb2811fde302ed790a48646e39ee05b4dc411efe519f94fdafaf32011192cf14"
+    },
+    {
+      "path": "examples/spirals_batchnorm.py",
+      "size": 2420,
+      "sha256": "bed36d36aa19b53732ccc63f43ce585b425dd9feab3373a7d3843de32a600040"
+    },
+    {
+      "path": "examples/tiny_llm_lora.py",
+      "size": 3393,
+      "sha256": "24ae58cdc6af2009892d4cd9ace45f9f351fce591eae26de33c37b5bbea3610e"
+    },
+    {
+      "path": "examples/trainer_callbacks.py",
+      "size": 2803,
+      "sha256": "f4aa41566ec820f44b556d0ff2560e4e7765efb33affaecad3f9d1b5e7d55958"
+    },
+    {
+      "path": "examples/transformer_max_token.py",
+      "size": 2694,
+      "sha256": "961ed955865f5f3c0072e1103effd9e5b6e914b2258e1cf816b9efa2d58cf045"
+    },
+    {
+      "path": "examples/vae_shapes.py",
+      "size": 2049,
+      "sha256": "8d4385f5942c84d402886eb310fef4c876fd0965c704f421a5eb3b637dd5c333"
+    },
+    {
+      "path": "examples/variational_inference.py",
+      "size": 1896,
+      "sha256": "a89a96afff1795dd07851e30dc716d8499af5858da112778c36e1b3838df524a"
+    },
+    {
+      "path": "examples/xor_mlp.py",
+      "size": 1438,
+      "sha256": "560643a18878cf586eb534cba893baeb938f3022559910608d8ec72dee100490"
+    },
+    {
+      "path": "fixtures/vectors.bin",
+      "size": 112036,
+      "sha256": "92ff30d4dfb2498f5bf8b6d6a188cbf91d9d43b1b9d0273d44da9a105ed0336a"
+    },
+    {
+      "path": "golden.py",
+      "size": 309,
+      "sha256": "0c389c9b343311b6e097b95984c217cdce8590b3107eaeace62e7accea1ee452"
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 3454,
+      "sha256": "a5b5d49d533181f9baa2da7b8bea428201062c8d53724f1403f08589618a269d"
+    },
+    {
+      "path": "src/minitorch/__init__.py",
+      "size": 2538,
+      "sha256": "bb38248d94422bc17376b64bc35fe57107ac1c6583376a0d3bae58d230c55981"
+    },
+    {
+      "path": "src/minitorch/__main__.py",
+      "size": 8652,
+      "sha256": "c8ebf287beb84a0cecf493ff1578b7f1a7d2f511ab06b5ef56089aac95a836f7"
+    },
+    {
+      "path": "src/minitorch/adversarial.py",
+      "size": 5245,
+      "sha256": "64a49b932e6579df8e679dd29b2b6f5d682ae70957e8b1b57fafe57721850034"
+    },
+    {
+      "path": "src/minitorch/autograd.py",
+      "size": 10050,
+      "sha256": "21a036e8d00993c3a8bcc26e3aa6844fce2828b942662f0dcf49f64bf25166ad"
+    },
+    {
+      "path": "src/minitorch/bench.py",
+      "size": 2956,
+      "sha256": "0fb0027497d7999ba44bd66934e5371b9e45277a8099ba84c24a57cf49ee8756"
+    },
+    {
+      "path": "src/minitorch/clip.py",
+      "size": 625,
+      "sha256": "36c2f285f20060401af1b51db20cb768df3151ea4c57ac9bd2c9b5ef2f71a5dc"
+    },
+    {
+      "path": "src/minitorch/data.py",
+      "size": 28903,
+      "sha256": "3ca1fe1c590c17018f8f7328cacae03c7b1eedfa93faabdd245edd655cf4b535"
+    },
+    {
+      "path": "src/minitorch/datasets.py",
+      "size": 9676,
+      "sha256": "ec717a3904441106886c51cf0ef11553585c8453f5ef83feeed7c35a77f6fe2e"
+    },
+    {
+      "path": "src/minitorch/diffusion.py",
+      "size": 9934,
+      "sha256": "f495ba1d94ac10c1ee5773a265223d027c8ed70c922e58240aa6ac62b3b7341b"
+    },
+    {
+      "path": "src/minitorch/distributions.py",
+      "size": 22205,
+      "sha256": "2a999e3e9276d6986b855b72f1b943c4ad2ac8a5fd91921a1514abb55b9b0e0a"
+    },
+    {
+      "path": "src/minitorch/explain.py",
+      "size": 9018,
+      "sha256": "5ad4612addf098eee11d45f1f7b3f070d82d2a24ca684ea041ae1a5fbde972ae"
+    },
+    {
+      "path": "src/minitorch/export.py",
+      "size": 10662,
+      "sha256": "6f4d3cccc53f91219ae1081878e786055b9f0e49e11b9da139873c65d14ace36"
+    },
+    {
+      "path": "src/minitorch/flows.py",
+      "size": 5226,
+      "sha256": "9ebfb9a87a8e2ef471d59ee321290e0e0018f4b77719b0f93695222282deca82"
+    },
+    {
+      "path": "src/minitorch/functional/__init__.py",
+      "size": 3770,
+      "sha256": "518fccd49f1a453f546a76992239082371b474cf331c58df2f683951af98bb4a"
+    },
+    {
+      "path": "src/minitorch/functional/_utils.py",
+      "size": 1989,
+      "sha256": "a569cd792cd6e4a7acd8f511cf33d8061bcd2235ff29e5887a0ab8f0dddae11f"
+    },
+    {
+      "path": "src/minitorch/functional/activation.py",
+      "size": 7963,
+      "sha256": "1248d3be0f4ceb6a2e7953805d1b8d66d284b2b02691d0b2da0b012694ea066b"
+    },
+    {
+      "path": "src/minitorch/functional/attention.py",
+      "size": 2668,
+      "sha256": "2a94e26f00dacb570e0334c0c970f731739d629fcd79cee2168d95151b6b711e"
+    },
+    {
+      "path": "src/minitorch/functional/basic.py",
+      "size": 5252,
+      "sha256": "33a17ffb2991b3d001bd3391b7824fddce8fab0439b5255998106b7817f5f88a"
+    },
+    {
+      "path": "src/minitorch/functional/conv.py",
+      "size": 20564,
+      "sha256": "c62e4409e87f1de308a1399d152dece8937b6ef21fdf483909758316505f9036"
+    },
+    {
+      "path": "src/minitorch/functional/graph.py",
+      "size": 6307,
+      "sha256": "07f7b5efc1c532158a1f0fb820580b4335d1b6d2e0426a3ada881359f45d8194"
+    },
+    {
+      "path": "src/minitorch/functional/loss.py",
+      "size": 14902,
+      "sha256": "3ee3feb4f34d8b6d115010cc368bf8b44c4d92fb9d316747d5204c31e4f47e1f"
+    },
+    {
+      "path": "src/minitorch/functional/normalization.py",
+      "size": 5065,
+      "sha256": "4d783dae8e27dbe608ba1c33fcbae8720cb6450bb1d84db62912d8f70109a889"
+    },
+    {
+      "path": "src/minitorch/metrics.py",
+      "size": 15718,
+      "sha256": "268d2044fd7ef049a0591f4d81f13f05b8ff7ed4303f7b88efb09cc00a8b1744"
+    },
+    {
+      "path": "src/minitorch/mnist_data.py",
+      "size": 7453,
+      "sha256": "767d70efc35d69fe34aa195fb4058a85beb71f4e7ca1f843c1d76bb6b38b8b01"
+    },
+    {
+      "path": "src/minitorch/models.py",
+      "size": 19234,
+      "sha256": "0fb5d1d01df9441295fa4ea3614ad05d85c0778977b5e89ca74f548c5e244c1d"
+    },
+    {
+      "path": "src/minitorch/mse.py",
+      "size": 506,
+      "sha256": "9aa97ed3c0582ec909920239c5fa0a8b78a5ef62ac98f11bb49c5f1bb20f31cc"
+    },
+    {
+      "path": "src/minitorch/nn/__init__.py",
+      "size": 4027,
+      "sha256": "710009ff187973e9465e2cdb6b946007e4b8c397ae22d5e0f1f722beadc52418"
+    },
+    {
+      "path": "src/minitorch/nn/activation.py",
+      "size": 5356,
+      "sha256": "bb86664544f17fd2e410a82378503f5ded457bf995d68366e99d7b9818b0187b"
+    },
+    {
+      "path": "src/minitorch/nn/container.py",
+      "size": 4856,
+      "sha256": "e0c24cc46abb00efcde8262e11906c28a23db16a0f3091768b8685606b0fa39a"
+    },
+    {
+      "path": "src/minitorch/nn/conv.py",
+      "size": 10230,
+      "sha256": "18ae98834ddc033a58c3af1058ffa97f91793d525598e657be464fcfefce86d7"
+    },
+    {
+      "path": "src/minitorch/nn/dropout.py",
+      "size": 818,
+      "sha256": "0aac1c8c12fa84195ff50134cd41c040b5cccb462088dab63172f2ab3eeef2d2"
+    },
+    {
+      "path": "src/minitorch/nn/functional.py",
+      "size": 209,
+      "sha256": "152300ad73dbebf5bbe8b47338bda63e96f849db83c4fe21bcfb55b05c44d47b"
+    },
+    {
+      "path": "src/minitorch/nn/graph.py",
+      "size": 10130,
+      "sha256": "ce17f86bd0968b95f9d7823347a4ca55832963566b7da226a209263f3c3694e9"
+    },
+    {
+      "path": "src/minitorch/nn/init.py",
+      "size": 5331,
+      "sha256": "c1c5a638b4e4a4e306e490c6d66ccbd4f99352bbd771b83b4df399edc482a251"
+    },
+    {
+      "path": "src/minitorch/nn/linear.py",
+      "size": 4822,
+      "sha256": "fb03b16fd9415858ee84328d075fe60a76d268b6181801806f7aedab9f739793"
+    },
+    {
+      "path": "src/minitorch/nn/llm.py",
+      "size": 8818,
+      "sha256": "dbda4fd9cf2fa4d9412fa61166f88ebcbaacde4787b3a4b52f007d5141416f69"
+    },
+    {
+      "path": "src/minitorch/nn/lora.py",
+      "size": 6212,
+      "sha256": "2c82822c8dc15967cd8c420699e4b24f95df41ab8be95032ff68f65ea0fdcff3"
+    },
+    {
+      "path": "src/minitorch/nn/loss.py",
+      "size": 6957,
+      "sha256": "1cd3fb1ac79cfbed52bd2ea09809669a0dcd244790238f8a2f6dc57dce9a69a2"
+    },
+    {
+      "path": "src/minitorch/nn/module.py",
+      "size": 14819,
+      "sha256": "aa9893021ad01d10d98a8c88e90f552f3a263ce16702cf8f7da6737694915736"
+    },
+    {
+      "path": "src/minitorch/nn/normalization.py",
+      "size": 7951,
+      "sha256": "2f2014329f90b35372897503834b244b522dd37a37042c5cd55cbdc9d5397c79"
+    },
+    {
+      "path": "src/minitorch/nn/parameter.py",
+      "size": 672,
+      "sha256": "028057902e8104f165059f9fb722f677cddb0516395a015534577835bfb45acf"
+    },
+    {
+      "path": "src/minitorch/nn/prune.py",
+      "size": 7082,
+      "sha256": "6c59fd9f89210c2d79e7c3cbd962c6376d305fa0c61f664ea29678f785206b40"
+    },
+    {
+      "path": "src/minitorch/nn/rnn.py",
+      "size": 11595,
+      "sha256": "1a0297cf2d61b6c52c83995e07967e71ee0fe76ea6e100869335c00c248804ac"
+    },
+    {
+      "path": "src/minitorch/nn/sparse.py",
+      "size": 1739,
+      "sha256": "23c1d2ea8054b4f7fc2d3b75e6582af383f86328fe453102683255b94d2c7c41"
+    },
+    {
+      "path": "src/minitorch/nn/transformer.py",
+      "size": 16463,
+      "sha256": "00e018a4c01b637a98e998dc2d3e9429d8622aca4dd01a6800ff6ff98c9dc429"
+    },
+    {
+      "path": "src/minitorch/nn/utils.py",
+      "size": 5265,
+      "sha256": "f1f7b165408f2cb90ebff9115d73e9b3f0f233114f859db11b2ce0f01a25fdf2"
+    },
+    {
+      "path": "src/minitorch/optim/__init__.py",
+      "size": 779,
+      "sha256": "547ddece5712cf5ffdedf5db16e05e99f6122937a6fe303b835f26b580ecc98b"
+    },
+    {
+      "path": "src/minitorch/optim/adagrad.py",
+      "size": 3134,
+      "sha256": "014054d360c7d5c5e03b2f2ae01898af39d99192888c121cca72e49b98a61e18"
+    },
+    {
+      "path": "src/minitorch/optim/adam.py",
+      "size": 8571,
+      "sha256": "4998cd835aad11ca6b999f7c8c878d2448f731951d9bcff15db41e6864badc85"
+    },
+    {
+      "path": "src/minitorch/optim/lbfgs.py",
+      "size": 7938,
+      "sha256": "f11ad4d10508e0eb22265f9d7a475afcbd0d3fccd9d4d133ee0432d54b6aa298"
+    },
+    {
+      "path": "src/minitorch/optim/lr_scheduler.py",
+      "size": 18049,
+      "sha256": "c17177a13afec0491318309e503af77684158f5c1c62a38201e95223394ee2e8"
+    },
+    {
+      "path": "src/minitorch/optim/optimizer.py",
+      "size": 8537,
+      "sha256": "ee88bb0d8e1c1f23698cd26ca0cb9b01a11f134364ada541f90b554e2a53fa3f"
+    },
+    {
+      "path": "src/minitorch/optim/rmsprop.py",
+      "size": 3866,
+      "sha256": "e5619423a720b0fd1d2677d391ab20f76d85f89cd45f6aaedb9893024179e9c8"
+    },
+    {
+      "path": "src/minitorch/optim/rprop.py",
+      "size": 2045,
+      "sha256": "25363b24d96ec302b12b3968c9983f786229c1e985ec0bfceb1ee398bc264c30"
+    },
+    {
+      "path": "src/minitorch/optim/sgd.py",
+      "size": 1930,
+      "sha256": "7a568cac55ff5fd289280f5422acc0b0e58b907dd39732993484ee00173e478d"
+    },
+    {
+      "path": "src/minitorch/optim/swa_utils.py",
+      "size": 6634,
+      "sha256": "6486078f2afcc3d14a4fa33fc2042a10a24862e8d0c4b4856656dcaf29bfca67"
+    },
+    {
+      "path": "src/minitorch/optim/wrappers.py",
+      "size": 6548,
+      "sha256": "24ac858227ee99ea2b5fb9dd0c3907ebac081bd6857f892f4139ee7de829cf95"
+    },
+    {
+      "path": "src/minitorch/plot.py",
+      "size": 16655,
+      "sha256": "f24f4463c86cdf14c35a0cee10e839f971d5d1d251eb506c3a057530223bea8b"
+    },
+    {
+      "path": "src/minitorch/profiler.py",
+      "size": 11181,
+      "sha256": "d23136b2c062d292632a523859ab6906769cee6e775c01fe8082e72bfd608a8d"
+    },
+    {
+      "path": "src/minitorch/py.typed",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/minitorch/quantization.py",
+      "size": 16861,
+      "sha256": "f1063b6f523c83504883a4f48912dee9a205fab95481cb572e416f3e099332c5"
+    },
+    {
+      "path": "src/minitorch/rl/__init__.py",
+      "size": 727,
+      "sha256": "3993d16436af8a5eee00d3eced6d33c0f96b68cb4c47feb07c836d0e51804466"
+    },
+    {
+      "path": "src/minitorch/rl/agents.py",
+      "size": 16406,
+      "sha256": "62be0019f0ac5c4cadd563414fc88ce6145367321adbc98d9655b54e447bcd07"
+    },
+    {
+      "path": "src/minitorch/rl/core.py",
+      "size": 3606,
+      "sha256": "e6fd88b24ac071a47dc65fb1dd38f5d1e3d1c2e486adba4e2301c363bb5c9aab"
+    },
+    {
+      "path": "src/minitorch/rl/envs.py",
+      "size": 12044,
+      "sha256": "4723f4b3765048c3fe530ae2af57ddddc03e9ac9d6978fb047e97534330f9585"
+    },
+    {
+      "path": "src/minitorch/schedule.py",
+      "size": 366,
+      "sha256": "3058bf5d974b74ab77d24d0104f132d4c49f7bf3349b77dc9ebf790551518cb6"
+    },
+    {
+      "path": "src/minitorch/serialization.py",
+      "size": 2182,
+      "sha256": "7d3d964584d3eabaf7b7dfdbb4ed1fbb2ff21603056bb21e9a1d5a9d473d2619"
+    },
+    {
+      "path": "src/minitorch/tensor.py",
+      "size": 74421,
+      "sha256": "f0aad3ea436eaf7a85fdbd3560692c26c58a8fb1703f22fd1cba166f605760bd"
+    },
+    {
+      "path": "src/minitorch/text.py",
+      "size": 6846,
+      "sha256": "6af2e963e3f133cc978b4e078cda78c8e5723e656cd84ea644eb333017272c66"
+    },
+    {
+      "path": "src/minitorch/train_mnist.py",
+      "size": 9837,
+      "sha256": "4a22d967436ad92881b4fc111a170a7d194d56dd45eae84c33bf667bb9e620e3"
+    },
+    {
+      "path": "src/minitorch/training.py",
+      "size": 20120,
+      "sha256": "289774417990cd3329e7a1060eca143e1de37a504a12ec4e8bf7773b1e2ff492"
+    },
+    {
+      "path": "src/minitorch/transforms.py",
+      "size": 7126,
+      "sha256": "11eb48ebc37d519ffa5c80852f9c5af0857d6752b253a1db6f3990eeaf6925ca"
+    },
+    {
+      "path": "src/minitorch/tune.py",
+      "size": 10112,
+      "sha256": "45888fd03ab27a2c41a53e3eea589ea5b0f4825b0bbfdf3d4475068f5d292622"
+    },
+    {
+      "path": "src/minitorch/utils/__init__.py",
+      "size": 212,
+      "sha256": "159fbc853a7da25021393d6254823677dc08c8c16269f11e5d1629e44ecd12f9"
+    },
+    {
+      "path": "src/minitorch/utils/checkpoint.py",
+      "size": 7260,
+      "sha256": "5ef831624a47f9d97668081417a0f2ebcbec39731f96294e94230d2cedc1c0d6"
+    },
+    {
+      "path": "src/minitorch/viz.py",
+      "size": 3436,
+      "sha256": "97779b465e2f82753bdaae3bdcb9a92d302da598e6dcdeaf347af92ad5c97ffd"
+    },
+    {
+      "path": "tests/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_api_edges.py",
+      "size": 7799,
+      "sha256": "8f7a9c6fce2d275579f563c1b1ac3b023fed1f527b8db7e609c5ec7fe0a9c86a"
+    },
+    {
+      "path": "tests/test_api_reference.py",
+      "size": 1208,
+      "sha256": "7661c15243b194a2ffaa5e3a0403cff3fb710fc4ec945cb96191e751392b52aa"
+    },
+    {
+      "path": "tests/test_attention_rnn.py",
+      "size": 10720,
+      "sha256": "9dcf01aa265eeac6a7390d96bb99f5fd3c9efad58abb3cd078f2db13a64349d2"
+    },
+    {
+      "path": "tests/test_autograd_advanced.py",
+      "size": 8803,
+      "sha256": "616356842d032a9a48cd5d35abf312dc10ca94495b4c7ae056e49b69ad74bb15"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "size": 2871,
+      "sha256": "b6f6e6515b39457bb9acad5be47a0e2826be454912d9121330e54b10b4283dc5"
+    },
+    {
+      "path": "tests/test_cobertura_1_1_0.py",
+      "size": 7052,
+      "sha256": "c5099f18cae7c8778a22b10ea1d1f190fad5c4fcd50794da380c59085089564c"
+    },
+    {
+      "path": "tests/test_core_extras.py",
+      "size": 7827,
+      "sha256": "13782f97429c644c141560cd22c1ca18dd98b756f1ac061fe6bd28d94ecd0ece"
+    },
+    {
+      "path": "tests/test_correcoes_1_0_1.py",
+      "size": 3043,
+      "sha256": "0deda0652641b933d77c5236f5b3a12a5ceeba344003ff4f81eb1294fa7321a8"
+    },
+    {
+      "path": "tests/test_correcoes_1_1_0.py",
+      "size": 9339,
+      "sha256": "455e87c72458216ac7d5e623917e8a92dc9ed724193ebfaa0f6fd0d5999e1b76"
+    },
+    {
+      "path": "tests/test_data_utils.py",
+      "size": 9289,
+      "sha256": "57c7f45a1f0f120c6f621c685ed50e45c25eea9d0e358f207c8bfaca0b98d27c"
+    },
+    {
+      "path": "tests/test_distributions.py",
+      "size": 10427,
+      "sha256": "13abbf244f6a6a53661ac0efd74a485e63565779f1c9014cd99adcefdc7ceda1"
+    },
+    {
+      "path": "tests/test_docs.py",
+      "size": 1331,
+      "sha256": "9b4b0433f6832042e48d5e7d876b6f2de2f06ac2a2ea1917354461e64a638428"
+    },
+    {
+      "path": "tests/test_examples.py",
+      "size": 1665,
+      "sha256": "ca0091c907befb3bcf9c6a1e1a880cb3638149f824612fcf98db8c78f933bfed"
+    },
+    {
+      "path": "tests/test_explain_adversarial.py",
+      "size": 6368,
+      "sha256": "03f04600b22a7335ed72cffc891e5bcad3f18611feb27ecfd73d08e4ab557b10"
+    },
+    {
+      "path": "tests/test_fixtures.py",
+      "size": 838,
+      "sha256": "c214d30b205b7ea7729ebe2d61943230bdb045deaa671348139c0f55c4ba3e98"
+    },
+    {
+      "path": "tests/test_generative.py",
+      "size": 7209,
+      "sha256": "f9cd8d30078350a9380d55cea425881ee7b62a94a6adb87ff0d0c8d4517223cb"
+    },
+    {
+      "path": "tests/test_gradcheck_ops.py",
+      "size": 10338,
+      "sha256": "c524265a10e120360aa5b13af636c3df8c0a7f9078303b17f5d7c0e18855c6ed"
+    },
+    {
+      "path": "tests/test_graph.py",
+      "size": 7886,
+      "sha256": "dfa139727bce357ee88d51f0aea4f445ff5c944b214a0a31ca21882ae6074bd7"
+    },
+    {
+      "path": "tests/test_llm.py",
+      "size": 11360,
+      "sha256": "12b9ec1a7ce5b1ecf8400f598195a0d817ca00cd5ebf47cb269fc8e4d499a1fc"
+    },
+    {
+      "path": "tests/test_metrics_extra.py",
+      "size": 5108,
+      "sha256": "f708d6d09a26c2e6893c41b224b8b8771610b9097e001a70a641812704b8a798"
+    },
+    {
+      "path": "tests/test_mnist.py",
+      "size": 5436,
+      "sha256": "580af5ad5f1746adda5ab8a720104043763a09cb0caa1072dab585536b67083c"
+    },
+    {
+      "path": "tests/test_models_text.py",
+      "size": 8936,
+      "sha256": "e0993de7988cb219e67d5c5c5ebc7d6b938d4bc0011b8801a04f3af7226916c5"
+    },
+    {
+      "path": "tests/test_nn_extra.py",
+      "size": 20715,
+      "sha256": "21f873805eddb524312c135e58723d7ea2becd8601c8f3dedb34db5c78bba9f9"
+    },
+    {
+      "path": "tests/test_nn_modules.py",
+      "size": 14585,
+      "sha256": "a98260abb72671e8cd3e5d4eef3443ecadef397bd20611ade94ace953294ae67"
+    },
+    {
+      "path": "tests/test_numerical_grad.py",
+      "size": 8022,
+      "sha256": "762a6689388c7f67da048b469ca9ad703d127e6dc071b5766d60e3689cb39e6e"
+    },
+    {
+      "path": "tests/test_optim.py",
+      "size": 7845,
+      "sha256": "03cbfb8fd2f9d0cdd4827437643cde7cbc83ae14b97c1858dfa19e437a708138"
+    },
+    {
+      "path": "tests/test_optim_advanced.py",
+      "size": 9655,
+      "sha256": "96709c8aa943ee21b28db2da32360e0656ea2cf4d4308957da254f6211bf5f4f"
+    },
+    {
+      "path": "tests/test_optim_extra.py",
+      "size": 9731,
+      "sha256": "0ed180ff46b892d35eb771fabd3a55ab23501d2a92dd66c5fc70db5224f869a6"
+    },
+    {
+      "path": "tests/test_properties_hypothesis.py",
+      "size": 2652,
+      "sha256": "d3f16d45283230d70aa92d276c6bd4d1d5032f9eb5d1ab410511b1c161357566"
+    },
+    {
+      "path": "tests/test_quantization.py",
+      "size": 6468,
+      "sha256": "9c2f5a56f21d5c3364acf4aa2a0266c42a8d3b4d9cc873ef9e3aa4fd313e7ccf"
+    },
+    {
+      "path": "tests/test_regressions.py",
+      "size": 10344,
+      "sha256": "0e0b6a07fc575a831151738b3d7791829b259b5ca6f6681ff7108b3a57eef5dc"
+    },
+    {
+      "path": "tests/test_release_metadata.py",
+      "size": 1231,
+      "sha256": "f86eb85586c56053b3166265c89b0f919906bf6f0ff9708f18f3b21046152cb8"
+    },
+    {
+      "path": "tests/test_rl.py",
+      "size": 9825,
+      "sha256": "f2a070d5c45c85e65bc04655c5987497798ea4d0bd6720d2da12c205bcd8f597"
+    },
+    {
+      "path": "tests/test_subgradients.py",
+      "size": 1742,
+      "sha256": "3d3954a44c11a6477a7d8c7a846ab134e116e072a1fdbd2ccf6679a999f56b6f"
+    },
+    {
+      "path": "tests/test_tensor_api.py",
+      "size": 9468,
+      "sha256": "1fce7853389f597d1de8d9b783a48bb8b2b7a0201433772ec14fdb034af664c2"
+    },
+    {
+      "path": "tests/test_tensor_ops.py",
+      "size": 2517,
+      "sha256": "1360588dfe8415a6f5b181bcfef20a2093a82e7bcf90e9f0a7b8cd5023c23904"
+    },
+    {
+      "path": "tests/test_tools.py",
+      "size": 10403,
+      "sha256": "5a610d392b1f626acb8a861352dc1dcd2044379a0ce7b23f2512d3c1221e970b"
+    },
+    {
+      "path": "tests/test_training_data.py",
+      "size": 17594,
+      "sha256": "6f87e36e3d3aa290ed94e33863ebac3ebb8dd2273b9501f25451d51043059959"
+    },
+    {
+      "path": "tests/test_xor_mlp.py",
+      "size": 2592,
+      "sha256": "5b44df73dcaa52dc55ad4d8e3ea102cb24af090d3432de781f842e3edb037ddc"
+    },
+    {
+      "path": "tools/README.md",
+      "size": 1715,
+      "sha256": "1c918d247e3e6823a00395a3b2b270fd6252d3c933899359fc0fe3a09ca99a5c"
+    },
+    {
+      "path": "tools/bench.py",
+      "size": 452,
+      "sha256": "98da70217b85e09f0523a050ebf6e257efb53bb6ad2a8d79cb4377628464fad6"
+    },
+    {
+      "path": "tools/bench_pyperf.py",
+      "size": 6753,
+      "sha256": "53e985f91508369f5d2daa6f163b00b1d4170ef47d5747aac8bfff579b68c1b8"
+    },
+    {
+      "path": "tools/dev.py",
+      "size": 3449,
+      "sha256": "e8a364584bcc3d4e1c4e03f7bc6173dfa1617cf6b793f328351ac894fcdb922a"
+    },
+    {
+      "path": "tools/gen_api_ref.py",
+      "size": 6413,
+      "sha256": "d85de1b27f4c3b060d2758507fd6f7e0c92146f2ab0dfde71949b65915add304"
+    },
+    {
+      "path": "tools/test_matrix.py",
+      "size": 6692,
+      "sha256": "09ba7d1abd23479bb0e2827bf5f7c7898a4779399a8e130c1da3b547c83037d1"
+    },
+    {
+      "path": "train_mnist.py",
+      "size": 450,
+      "sha256": "c2eb7e1a1decba30987d4c514623dac55456a50ab17d0d658d64c132fcb92996"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "minitorch_version": "5.0.0",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "python_implementation": "CPython",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": "unknown",
+    "cpu_count": "3",
+    "dtype_default_before_run": "float64",
+    "benchmark_dtype": "float32",
+    "blas_info": "{\"Build Dependencies\": {\"blas\": {\"detection method\": \"pkgconfig\", \"found\": true, \"include directory\": \"/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/include\", \"lib directory\": \"/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/lib\", \"name\": \"scipy-openblas\", \"openblas configuration\": \"OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64\", \"pc file directory\": \"/project/.openblas\", \"version\": \"0.3.30\"}, \"lapack\": {\"detection method\": \"pkgconfig\", \"found\": true, \"include directory\": \"/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/include\", \"lib directory\": \"/opt/_internal/cpython-3.13.8/lib/python3.13/site-packages/scipy_openblas64/lib\", \"name\": \"scipy-openblas\", \"openblas configuration\": \"OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64\", \"pc file directory\": \"/project/.openblas\", \"version\": \"0.3.30\"}}, \"Compilers\": {\"c\": {\"commands\": \"cc\", \"linker\": \"ld.bfd\", \"name\": \"gcc\", \"version\": \"14.2.1\"}, \"c++\": {\"commands\": \"c++\", \"linker\": \"ld.bfd\", \"name\": \"gcc\", \"version\": \"14.2.1\"}, \"cython\": {\"commands\": \"cython\", \"linker\": \"cython\", \"name\": \"cython\", \"version\": \"3.2.1\"}}, \"Machine Information\": {\"build\": {\"cpu\": \"x86_64\", \"endian\": \"little\", \"family\": \"x86_64\", \"system\": \"linux\"}, \"host\": {\"cpu\": \"x86_64\", \"endian\": \"little\", \"family\": \"x86_64\", \"system\": \"linux\"}}, \"Python Information\": {\"path\": \"/tmp/build-env-w_be3r90/bin/python\", \"version\": \"3.13\"}, \"SIMD Extensions\": {\"baseline\": [\"SSE\", \"SSE2\", \"SSE3\"], \"found\": [\"SSSE3\", \"SSE41\", \"POPCNT\", \"SSE42\", \"AVX\", \"F16C\", \"FMA3\", \"AVX2\", \"AVX512F\", \"AVX512CD\", \"AVX512_SKX\", \"AVX512_CLX\", \"AVX512_CNL\", \"AVX512_ICL\"], \"not found\": [\"AVX512_KNL\", \"AVX512_KNM\", \"AVX512_SPR\"]}}"
+  },
+  "mode": "smoke-not-pyperf",
+  "results": [
+    {
+      "name": "matmul.forward_backward.128x128",
+      "samples_seconds": [
+        0.0002517819998502091,
+        0.00028145499982201727,
+        0.00026403000015307043
+      ],
+      "median_seconds": 0.00026403000015307043,
+      "min_seconds": 0.0002517819998502091,
+      "max_seconds": 0.00028145499982201727,
+      "python_tracemalloc_peak_bytes": 329624,
+      "note": "tracemalloc não mede integralmente alocações nativas do NumPy/BLAS"
+    },
+    {
+      "name": "conv2d.forward_backward.n4_c8_hw32_k3",
+      "samples_seconds": [
+        0.0015987109998150117,
+        0.001578501000039978,
+        0.001583097999855454
+      ],
+      "median_seconds": 0.001583097999855454,
+      "min_seconds": 0.001578501000039978,
+      "max_seconds": 0.0015987109998150117,
+      "python_tracemalloc_peak_bytes": 3401336,
+      "note": "tracemalloc não mede integralmente alocações nativas do NumPy/BLAS"
+    },
+    {
+      "name": "max_pool2d.forward_backward.n8_c16_hw32",
+      "samples_seconds": [
+        0.0014141379999728088,
+        0.0014188049999575014,
+        0.0014288800000485935
+      ],
+      "median_seconds": 0.0014188049999575014,
+      "min_seconds": 0.0014141379999728088,
+      "max_seconds": 0.0014288800000485935,
+      "python_tracemalloc_peak_bytes": 1642152,
+      "note": "tracemalloc não mede integralmente alocações nativas do NumPy/BLAS"
+    },
+    {
+      "name": "attention.forward_backward.b4_h4_s64_d32",
+      "samples_seconds": [
+        0.001071031999799743,
+        0.0010084299999562063,
+        0.000991654000017661
+      ],
+      "median_seconds": 0.0010084299999562063,
+      "min_seconds": 0.000991654000017661,
+      "max_seconds": 0.001071031999799743,
+      "python_tracemalloc_peak_bytes": 2116260,
+      "note": "tracemalloc não mede integralmente alocações nativas do NumPy/BLAS"
+    },
+    {
+      "name": "cross_entropy.forward_backward.b256_c100",
+      "samples_seconds": [
+        0.00022767600012230105,
+        0.00017570900013197388,
+        0.00016643499998281186
+      ],
+      "median_seconds": 0.00017570900013197388,
+      "min_seconds": 0.00016643499998281186,
+      "max_seconds": 0.00022767600012230105,
+      "python_tracemalloc_peak_bytes": 446640,
+      "note": "tracemalloc não mede integralmente alocações nativas do NumPy/BLAS"
+    },
+    {
+      "name": "softmax.forward.512x512",
+      "samples_seconds": [
+        0.0004513259998475405,
+        0.0004535200000646,
+        0.0004157440000653878
+      ],
+      "median_seconds": 0.0004513259998475405,
+      "min_seconds": 0.0004157440000653878,
+      "max_seconds": 0.0004535200000646,
+      "python_tracemalloc_peak_bytes": 2133512,
+      "note": "tracemalloc não mede integralmente alocações nativas do NumPy/BLAS"
+    },
+    {
+      "name": "training.mlp.forward_backward_adam.b64",
+      "samples_seconds": [
+        0.0009141000000454369,
+        0.0009575849999237107,
+        0.0008665699999710341
+      ],
+      "median_seconds": 0.0009141000000454369,
+      "min_seconds": 0.0008665699999710341,
+      "max_seconds": 0.0009575849999237107,
+      "python_tracemalloc_peak_bytes": 3219388,
+      "note": "tracemalloc não mede integralmente alocações nativas do NumPy/BLAS"
+    }
+  ]
+}

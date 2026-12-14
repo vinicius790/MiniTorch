@@ -1,0 +1,22 @@
+# Arquivos de identidade, licença e documentação principal.
+include LICENSE README.md CHANGELOG.md CITATION.cff CODE_OF_CONDUCT.md CONTRIBUTING.md SECURITY.md MODEL_CARD.md
+include pyproject.toml MANIFEST.in train_mnist.py
+include .pre-commit-config.yaml
+
+# Código, testes (incluindo fixture binária) e documentação histórica.
+recursive-include src *.py *.typed
+recursive-include tests *.py *.bin
+recursive-include docs *.md *.json *.txt
+recursive-include examples *.py *.md
+recursive-include tools *.py *.md
+recursive-include benchmarks *.py *.md
+recursive-include projects *.py *.md
+recursive-include .github/workflows *.yml
+include benchmark_data/README.md
+
+# Dados sintéticos grandes são distribuídos separadamente no ZIP de engenharia.
+prune benchmark_data/generated
+prune .git
+prune dist
+
+global-exclude __pycache__ *.py[cod] *.egg-info

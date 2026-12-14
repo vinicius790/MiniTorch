@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se usar o MiniTorch em trabalhos acadêmicos ou materiais didáticos, cite-o assim."
+title: "MiniTorch: framework de deep learning do zero sobre NumPy"
+type: software
+authors:
+  - name: "Geraliza Castlevania"
+version: 10.0.1
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - deep learning
+  - autograd
+  - numpy
+  - educação
+  - transformers
+  - aprendizado por reforço
+abstract: >-
+  Framework de deep learning no estilo PyTorch escrito do zero sobre NumPy:
+  autograd define-by-run, camadas (CNN, RNN, Transformer, blocos de LLM, GNN),
+  otimizadores, distribuições, fluxos, difusão, quantização, aprendizado por
+  reforço, explicabilidade e ferramentas, com testes que verificam a matemática.

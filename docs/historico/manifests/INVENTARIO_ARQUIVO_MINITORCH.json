@@ -1,0 +1,185 @@
+{
+  "archive": "04-01-minitorch.rar",
+  "bytes": 1734187,
+  "rar_format": "RAR5",
+  "needs_password": false,
+  "solid": false,
+  "entries_total": 723,
+  "files": 526,
+  "directories": 197,
+  "uncompressed_total": 2576940,
+  "packed_total": 1667372,
+  "compression_methods": {
+    "51": 248,
+    "48": 278
+  },
+  "extensions": {
+    ".md": 61,
+    ".toml": 1,
+    "<sem extensão>": 282,
+    ".sample": 14,
+    ".0": 2,
+    ".1": 1,
+    ".pack": 2,
+    ".idx": 2,
+    ".rev": 2,
+    ".mtimes": 1,
+    ".yml": 5,
+    ".py": 148,
+    ".cff": 1,
+    ".yaml": 1,
+    ".in": 1,
+    ".bin": 1,
+    ".typed": 1
+  },
+  "unsafe_paths": [],
+  "symlinks": [],
+  "top_level": {
+    "README.md": 1,
+    "pyproject.toml": 1,
+    ".git": 480,
+    ".github": 9,
+    "CHANGELOG.md": 1,
+    "CONTRIBUTING.md": 1,
+    "examples": 33,
+    "tests": 38,
+    "tools": 5,
+    "docs": 57,
+    "CITATION.cff": 1,
+    ".editorconfig": 1,
+    ".gitattributes": 1,
+    ".gitignore": 1,
+    ".pre-commit-config.yaml": 1,
+    "CODE_OF_CONDUCT.md": 1,
+    "golden.py": 1,
+    "LICENSE": 1,
+    "MANIFEST.in": 1,
+    "SECURITY.md": 1,
+    "train_mnist.py": 1,
+    "fixtures": 2,
+    "src": 83,
+    "": 1
+  },
+  "largest_files": [
+    {
+      "path": "04-01-minitorch/.git/objects/pack/pack-ef8971e66b3c37d1baf10e3bd160ace09c13e8b3.pack",
+      "bytes": 398633,
+      "packed_bytes": 398582,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/fixtures/vectors.bin",
+      "bytes": 112036,
+      "packed_bytes": 112036,
+      "method": 48
+    },
+    {
+      "path": "04-01-minitorch/src/minitorch/tensor.py",
+      "bytes": 74421,
+      "packed_bytes": 16543,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/docs/referencia/minitorch.nn.md",
+      "bytes": 26653,
+      "packed_bytes": 6230,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/docs/referencia/minitorch.functional.md",
+      "bytes": 22290,
+      "packed_bytes": 4979,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/src/minitorch/distributions.py",
+      "bytes": 22205,
+      "packed_bytes": 4975,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/.git/index",
+      "bytes": 21579,
+      "packed_bytes": 9955,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/.git/objects/3b/196aa715841a7620d3eccfd1e27db6dd2dcd98",
+      "bytes": 21057,
+      "packed_bytes": 21057,
+      "method": 48
+    },
+    {
+      "path": "04-01-minitorch/.git/objects/0f/bd30982703cc7504d8c81f967bdb691d4578b5",
+      "bytes": 21048,
+      "packed_bytes": 21048,
+      "method": 48
+    },
+    {
+      "path": "04-01-minitorch/tests/test_nn_extra.py",
+      "bytes": 20715,
+      "packed_bytes": 5881,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/src/minitorch/functional/conv.py",
+      "bytes": 20564,
+      "packed_bytes": 5419,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/docs/API.md",
+      "bytes": 19591,
+      "packed_bytes": 8674,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/.git/objects/a8/d641db057b76647263a31c12f82d1d1a953961",
+      "bytes": 19277,
+      "packed_bytes": 19277,
+      "method": 48
+    },
+    {
+      "path": "04-01-minitorch/src/minitorch/models.py",
+      "bytes": 19234,
+      "packed_bytes": 5109,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/.git/objects/10/5ebf3f79c8a4e63cf92326897aad3de240f59f",
+      "bytes": 19047,
+      "packed_bytes": 19047,
+      "method": 48
+    },
+    {
+      "path": "04-01-minitorch/src/minitorch/training.py",
+      "bytes": 18892,
+      "packed_bytes": 5075,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/src/minitorch/optim/lr_scheduler.py",
+      "bytes": 18049,
+      "packed_bytes": 4606,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/docs/ARQUITETURA.md",
+      "bytes": 17953,
+      "packed_bytes": 7728,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/README.md",
+      "bytes": 17225,
+      "packed_bytes": 7503,
+      "method": 51
+    },
+    {
+      "path": "04-01-minitorch/src/minitorch/quantization.py",
+      "bytes": 16861,
+      "packed_bytes": 4595,
+      "method": 51
+    }
+  ]
+}

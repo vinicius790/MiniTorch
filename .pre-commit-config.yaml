@@ -1,0 +1,15 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format
+  - repo: local
+    hooks:
+      - id: api-reference
+        name: referência da API em dia
+        entry: python tools/gen_api_ref.py --check
+        language: system
+        pass_filenames: false
+        files: ^src/

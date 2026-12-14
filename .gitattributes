@@ -1,0 +1,4 @@
+# Normaliza fins de linha (evita avisos LF/CRLF no Windows) e protege o binário
+* text=auto eol=lf
+*.bin binary
+*.gz binary

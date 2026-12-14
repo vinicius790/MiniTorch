@@ -1,0 +1,62 @@
+04-01-minitorch/
+│
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   └── workflows/               # CI, segurança, release e benchmarks
+│
+├── src/
+│   └── minitorch/
+│       ├── tensor.py            # Tensor, fita define-by-run e backward iterativo
+│       ├── autograd.py          # grad, jacobian, hessian, hvp, vjp, gradcheck, detect_anomaly
+│       ├── functional/          # Operações diferenciáveis (activation, conv, loss, graph, attention...)
+│       ├── nn/                  # Módulos base + vision, attention_vision, llm, lora, peft, ssm_moe, ssm, tabular, geometric, graph, prune
+│       ├── optim/               # 15 otimizadores clássicos + modern (Muon, SophiaG, SignSGD) + lr_scheduler + swa_utils
+│       ├── rl/                  # Ambientes, ReplayBuffer, GAE, Q-learning, REINFORCE, DQN, A2C, PPO, GymnasiumAdapter
+│       ├── utils/               # Checkpoint de gradiente e utilitários internos
+│       ├── linalg.py            # Álgebra linear diferenciável (trace, solve, inv, logdet, matrix_power)
+│       ├── flow_matching.py     # odeint (Euler/Midpoint/RK4), NeuralODEBlock, VelocityMLP, ConditionalFlowMatching
+│       ├── pinn.py              # Sine, FourierFeatures, SIREN/PINNNet (forward_jet analítico), PINNSolver
+│       ├── timeseries.py        # RevIN, MovingAvgDecomposition, NLinear, DLinear, PatchTST, pinball_loss, sMAPE, MASE
+│       ├── alignment.py         # sequence_log_probs, dpo_loss, ipo_loss, simpo_loss, orpo_loss
+│       ├── distillation.py      # info_nce_loss e distillation_loss (Hinton KD)
+│       ├── uncertainty.py       # TemperatureScaler e SplitConformalClassifier
+│       ├── evaluation.py        # NDCG, MRR, Brier, PSI, Wasserstein-1D e métricas de equidade
+│       ├── bayes_opt.py         # LHS, GaussianProcessSurrogate (RBF/Matérn 5/2), EI/UCB/PI, BayesianOptimizer
+│       ├── diagnostics.py       # gradient_flow_report e activation_stats não invasivos
+│       └── data, datasets, transforms, training, experiment, reproducibility, models, text, tokenizers, metrics, distributions, flows, diffusion, quantization, explain, adversarial, profiler, plot, tune, export, viz, serialization, bench, __main__
+│
+├── tests/
+│   ├── fixtures/                # Fixtures binárias versionáveis
+│   ├── support/                 # Helpers exclusivos dos testes
+│   └── test_*.py                # Matriz completa determinística (inclui 17 suítes test_v11_*.py)
+│
+├── docs/
+│   ├── adr/                     # 28 registros de decisões arquiteturais (ADR-0001..0028)
+│   ├── benchmarks/              # Protocolos e baselines
+│   ├── guias/                   # 22 guias didáticos executáveis (01..22)
+│   ├── historico/               # Snapshots, planos, relatórios e manifestos preservados
+│   ├── planos/                  # Planos técnicos ativos
+│   ├── referencia/              # Referência completa da API gerada das docstrings
+│   ├── API.md                   # Visão geral da API por módulo
+│   ├── ARQUITETURA.md           # Arquitetura interna e decisões de engenharia
+│   ├── PROJECT_STRUCTURE.md     # Regras de organização e manutenção da árvore
+│   └── TUTORIAL.md              # Tutorial introdutório
+│
+├── examples/                    # 38 scripts autocontidos executáveis em CP1252 estrito
+├── projects/                    # 7 projetos de referência ponta a ponta (tabular, visão, séries, LM, RL, grafo GCN, anomalias AE)
+├── benchmarks/                  # Harnesses de medição e perfilamento
+├── benchmark_data/              # Manifesto e corpus sintético opcional (fora de wheel/sdist)
+├── tools/                       # Automação (dev, test_matrix, gen_api_ref, run_examples, check_dist, benchmark_corpus)
+├── dist/                        # Wheel, sdist e checksums SHA-256
+│
+├── README.md
+├── CHANGELOG.md
+├── MODEL_CARD.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CODE_OF_CONDUCT.md
+├── CITATION.cff
+├── LICENSE
+├── pyproject.toml
+├── MANIFEST.in
+└── train_mnist.py

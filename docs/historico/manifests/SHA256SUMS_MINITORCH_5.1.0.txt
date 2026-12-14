@@ -1,0 +1,3 @@
+2309b2ca34a2a50ba488a93874af2c233d8f55107ae2bb555396378eb4897031  dist/minitorch-5.1.0-py3-none-any.whl
+f2f0be458bec21d9cba3d294fd95c98c9c271f0bee7925b81753df3c0293ffc3  dist/minitorch-5.1.0.tar.gz
+55ecb49adc43180f2cc09203526312dca4efd5d655c64b6278e56c9f022e75a9  MANIFESTO_RELEASE_5.1.0.json

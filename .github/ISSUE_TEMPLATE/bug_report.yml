@@ -1,0 +1,27 @@
+name: Relatar um bug
+description: Algo não funciona como documentado
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+      description: Descreva o comportamento observado e o esperado.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      description: Um trecho mínimo de código que mostra o problema.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Cole a saída de `python -m minitorch info`.
+      render: text
+    validations:
+      required: true

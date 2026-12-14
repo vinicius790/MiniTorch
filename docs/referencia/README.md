@@ -1,0 +1,60 @@
+# Referência da API
+
+Gerada por `tools/gen_api_ref.py` a partir das docstrings.
+
+- [`minitorch`](minitorch.md) — Pacote principal: Tensor e funções de criação
+- [`minitorch.autograd`](minitorch.autograd.md) — Ferramentas de autograd
+- [`minitorch.functional`](minitorch.functional.md) — Operações funcionais (F)
+- [`minitorch.nn`](minitorch.nn.md) — Camadas e módulos
+- [`minitorch.nn.init`](minitorch.nn.init.md) — Inicialização de pesos
+- [`minitorch.nn.utils`](minitorch.nn.utils.md) — Utilitários de nn
+- [`minitorch.nn.prune`](minitorch.nn.prune.md) — Poda
+- [`minitorch.nn.lora`](minitorch.nn.lora.md) — LoRA
+- [`minitorch.nn.graph`](minitorch.nn.graph.md) — Redes de grafos
+- [`minitorch.optim`](minitorch.optim.md) — Otimizadores
+- [`minitorch.optim.lr_scheduler`](minitorch.optim.lr_scheduler.md) — Agendadores de taxa de aprendizado
+- [`minitorch.optim.swa_utils`](minitorch.optim.swa_utils.md) — SWA e EMA
+- [`minitorch.data`](minitorch.data.md) — Datasets, samplers e DataLoader
+- [`minitorch.model_selection`](minitorch.model_selection.md) — Divisores de validação cruzada
+- [`minitorch.batch_augment`](minitorch.batch_augment.md) — MixUp e CutMix em lotes
+- [`minitorch.nn.vision`](minitorch.nn.vision.md) — Blocos de visão computacional
+- [`minitorch.datasets`](minitorch.datasets.md) — Datasets sintéticos
+- [`minitorch.transforms`](minitorch.transforms.md) — Transformações de dados
+- [`minitorch.training`](minitorch.training.md) — Trainer e callbacks
+- [`minitorch.experiment`](minitorch.experiment.md) — Diretórios offline de experimentos
+- [`minitorch.reproducibility`](minitorch.reproducibility.md) — Sementes e estados de geradores aleatórios
+- [`minitorch.models`](minitorch.models.md) — Zoo de modelos
+- [`minitorch.text`](minitorch.text.md) — Tokenizadores didáticos e texto
+- [`minitorch.tokenizers`](minitorch.tokenizers.md) — Adaptadores opcionais de tokenizers externos
+- [`minitorch.metrics`](minitorch.metrics.md) — Métricas
+- [`minitorch.distributions`](minitorch.distributions.md) — Distribuições de probabilidade
+- [`minitorch.flows`](minitorch.flows.md) — Fluxos normalizadores
+- [`minitorch.diffusion`](minitorch.diffusion.md) — Modelos de difusão
+- [`minitorch.quantization`](minitorch.quantization.md) — Quantização
+- [`minitorch.rl`](minitorch.rl.md) — Aprendizado por reforço e adaptadores de ambiente
+- [`minitorch.explain`](minitorch.explain.md) — Explicabilidade
+- [`minitorch.adversarial`](minitorch.adversarial.md) — Ataques adversariais
+- [`minitorch.profiler`](minitorch.profiler.md) — Profiler
+- [`minitorch.utils.checkpoint`](minitorch.utils.checkpoint.md) — Checkpoint de gradiente
+- [`minitorch.plot`](minitorch.plot.md) — Gráficos SVG
+- [`minitorch.tune`](minitorch.tune.md) — Busca de hiperparâmetros
+- [`minitorch.export`](minitorch.export.md) — Export para NumPy
+- [`minitorch.viz`](minitorch.viz.md) — Visualização do grafo
+- [`minitorch.serialization`](minitorch.serialization.md) — Serialização
+- [`minitorch.linalg`](minitorch.linalg.md) — Álgebra linear diferenciável
+- [`minitorch.distillation`](minitorch.distillation.md) — Destilação e perdas contrastivas
+- [`minitorch.evaluation`](minitorch.evaluation.md) — Ranking, drift e equidade
+- [`minitorch.uncertainty`](minitorch.uncertainty.md) — Calibração e predição conforme
+- [`minitorch.nn.ssm_moe`](minitorch.nn.ssm_moe.md) — ALiBi, LayerScale e roteador MoE
+- [`minitorch.nn.ssm`](minitorch.nn.ssm.md) — SSM seletivo (Mamba) e SparseMoE
+- [`minitorch.nn.attention_vision`](minitorch.nn.attention_vision.md) — SE, CBAM, ConvNeXt e FPN
+- [`minitorch.nn.tabular`](minitorch.nn.tabular.md) — Deep learning tabular (FT-Transformer e TabResNet)
+- [`minitorch.nn.geometric`](minitorch.nn.geometric.md) — Redes geométricas 3D (DeepSets, PointNet, EGNN)
+- [`minitorch.flow_matching`](minitorch.flow_matching.md) — ODEs neurais e Conditional Flow Matching
+- [`minitorch.alignment`](minitorch.alignment.md) — Alinhamento por preferência (DPO, IPO, SimPO, ORPO)
+- [`minitorch.pinn`](minitorch.pinn.md) — Redes informadas por física (SIREN, PINNNet e jatos)
+- [`minitorch.timeseries`](minitorch.timeseries.md) — Séries temporais (RevIN, NLinear, DLinear, PatchTST)
+- [`minitorch.bayes_opt`](minitorch.bayes_opt.md) — Otimização bayesiana com Processos Gaussianos
+- [`minitorch.diagnostics`](minitorch.diagnostics.md) — Diagnóstico de modelos
+- [`minitorch.nn.peft`](minitorch.nn.peft.md) — Adaptadores PEFT (IA3, bottleneck)
+- [`minitorch.optim.modern`](minitorch.optim.modern.md) — Otimizadores modernos (Muon, Sophia, SignSGD)

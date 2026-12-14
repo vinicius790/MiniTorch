@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.npz
+.DS_Store
+data/
+*.pkl
+.ipynb_checkpoints/
+
+.coverage.*
+runs/
+experiments/
+outputs/
+
+# Corpus sintético grande: incluído em ZIPs de benchmark, não no Git/pacotes
+/benchmark_data/generated/

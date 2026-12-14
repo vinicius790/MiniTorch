@@ -1,0 +1,21 @@
+name: Sugerir uma funcionalidade
+description: Uma camada, algoritmo ou ferramenta nova
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: O que deve ser adicionado e como seria usado (exemplo de API).
+    validations:
+      required: true
+  - type: textarea
+    id: referencia
+    attributes:
+      label: Referência
+      description: Artigo, livro ou implementação de referência.
+  - type: textarea
+    id: teste
+    attributes:
+      label: Como verificar
+      description: Que teste provaria que a implementação está correta (gradcheck, valor conhecido...)?
