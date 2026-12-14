@@ -20,6 +20,7 @@ Esta pasta contém projetos completos e executáveis, não apenas fragmentos de 
 | `reinforcement_learning_gridworld` | Controle sequencial discreto | ambiente GridWorld, Q-learning, avaliação | `python projects/reinforcement_learning_gridworld/train.py` |
 | `graph_node_classification` | Classificação semi-supervisionada de nós | grafo sintético, GCNConv, baseline MLP | `python projects/graph_node_classification/train.py` |
 | `anomaly_autoencoder` | Detecção não supervisionada de anomalias | Autoencoder, limiar por quantil, ROC-AUC | `python projects/anomaly_autoencoder/train.py` |
+| `pandas_torch_tabular_pipeline` | Pipeline tabular calibrado + ponte Pandas/PyTorch | FTTransformer, TemperatureScaler, Conformal, Drift, ponte PyTorch | `python projects/pandas_torch_tabular_pipeline/train.py` |
 
 ## Instalação e execução
 

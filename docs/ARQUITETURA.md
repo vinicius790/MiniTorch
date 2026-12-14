@@ -418,6 +418,13 @@ na fita:
   `dpo_loss`, `ipo_loss`, `simpo_loss`, `orpo_loss`, `info_nce_loss` e
   `distillation_loss`; `TemperatureScaler` e `SplitConformalClassifier`; métricas de
   ranking, drift e equidade; inspeção não invasiva de gradientes e ativações.
+- **Interoperabilidade opcional (`interop_pandas`, `interop_torch`):** carregamento
+  tardio sob demanda sem poluir o núcleo NumPy. Em Pandas: pré-processamento tabular
+  stateful sem vazamento (`DataFramePreprocessor`), janelas causais multi-entidade,
+  painéis de drift/equidade e leaderboard de `ExperimentRun`. Em PyTorch: tradução
+  recursiva bidirecional de árvores `nn.Module` com fusão automática de `LoRALinear`
+  e `IA3Linear`, oráculos de paridade forward/backward/otimizador, exportação
+  TorchScript/ONNX e benchmark comparativo (`benchmarks/compare_pytorch.py`).
 
 ## Comportamentos conhecidos (decididos e mantidos)
 

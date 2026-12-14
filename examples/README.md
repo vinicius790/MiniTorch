@@ -60,3 +60,5 @@ python -m minitorch train-mnist --model cnn --hidden 64 --epochs 3 --dtype float
 
 - `huggingface_tokenizer.py` — leitura e round-trip de tokenizer JSON local.
 - `gymnasium_adapter.py` — execução do CartPole com a API moderna de cinco retornos.
+- `pandas_tabular_timeseries_demo.py` — `DataFramePreprocessor`, `split_dataframe`, `FTTransformer`, painéis temporais multi-entidade, drift e fairness.
+- `pytorch_bridge_parity_demo.py` — tradução bidirecional MiniTorch↔PyTorch com fusão LoRA, oráculos de paridade e benchmark comparativo.

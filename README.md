@@ -202,6 +202,7 @@ Além dos exemplos curtos, `projects/` contém cinco aplicações executáveis c
 | [`reinforcement_learning_gridworld`](projects/reinforcement_learning_gridworld/) | Q-learning, política gulosa e avaliação independente |
 | [`graph_node_classification`](projects/graph_node_classification/) | GCN semi-supervisionada em comunidades sintéticas vs baseline MLP |
 | [`anomaly_autoencoder`](projects/anomaly_autoencoder/) | Detecção não supervisionada de anomalias com Autoencoder e ROC-AUC |
+| [`pandas_torch_tabular_pipeline`](projects/pandas_torch_tabular_pipeline/) | Pipeline tabular FT-Transformer + predição conforme + drift + ponte opcional Pandas/PyTorch |
 
 Exemplo: `python projects/tabular_classification/train.py --epochs 40 --seed 42 --output runs`. Veja [`projects/README.md`](projects/README.md) para instalação, comandos e limites dos datasets sintéticos.
 
@@ -218,7 +219,7 @@ Detalhes: [migração 5.2](docs/MIGRACAO_5_2.md), [release 5.2](docs/RELEASE_5_2
 
 ## Exemplos
 
-38 scripts executáveis, todos sem rede e em segundos (`python tools/dev.py examples`).
+40 scripts executáveis, todos sem rede e em segundos (`python tools/dev.py examples`).
 A lista completa, com resultados típicos, está em [`examples/README.md`](examples/README.md).
 
 | Tema | Scripts |
@@ -230,7 +231,7 @@ A lista completa, com resultados típicos, está em [`examples/README.md`](examp
 | Generativos | [`vae_shapes`](examples/vae_shapes.py) · [`gan_1d`](examples/gan_1d.py) · [`flow_moons`](examples/flow_moons.py) · [`diffusion_2d`](examples/diffusion_2d.py) · [`variational_inference`](examples/variational_inference.py) |
 | Grafos | [`gnn_communities`](examples/gnn_communities.py) · [`gin_graph_classification`](examples/gin_graph_classification.py) |
 | Reforço | [`rl_gridworld`](examples/rl_gridworld.py) · [`rl_cartpole`](examples/rl_cartpole.py) · [`bandits`](examples/bandits.py) |
-| Avaliação e implantação | [`calibration_metrics`](examples/calibration_metrics.py) · [`export_and_report`](examples/export_and_report.py) |
+| Avaliação e implantação | [`calibration_metrics`](examples/calibration_metrics.py) · [`export_and_report`](examples/export_and_report.py) · [`pandas_tabular_timeseries_demo`](examples/pandas_tabular_timeseries_demo.py) · [`pytorch_bridge_parity_demo`](examples/pytorch_bridge_parity_demo.py) |
 
 ---
 
@@ -356,7 +357,8 @@ documentada; os testes conferem apenas o formato da tabela e da fixture.
   [19. Checkpoints e reprodutibilidade](docs/guias/19-checkpoints-completos-e-reprodutibilidade.md)
   [20. Reprodutibilidade e gestão de experimentos](docs/guias/20-reprodutibilidade-e-gestao-de-experimentos.md) ·
   [21. Projetos de referência e fluxos completos](docs/guias/21-projetos-de-referencia-e-fluxos-completos.md) ·
-  [22. Expansões avançadas (v11)](docs/guias/22-novos-modulos-v11.md)
+  [22. Expansões avançadas (v11)](docs/guias/22-novos-modulos-v11.md) ·
+  [23. Interoperabilidade com Pandas e PyTorch](docs/guias/23-interoperabilidade-pandas-e-pytorch.md)
 - [Referência da API gerada](docs/referencia/README.md) — cada nome público, com assinatura
 - [Visão geral da API](docs/API.md) — opções e convenções por módulo
 - [Política de estabilidade](docs/ESTABILIDADE.md) — o que é API pública, SemVer e obsolescência

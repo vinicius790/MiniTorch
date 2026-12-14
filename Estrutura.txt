@@ -23,8 +23,8 @@
 │       ├── evaluation.py        # NDCG, MRR, Brier, PSI, Wasserstein-1D e métricas de equidade
 │       ├── bayes_opt.py         # LHS, GaussianProcessSurrogate (RBF/Matérn 5/2), EI/UCB/PI, BayesianOptimizer
 │       ├── diagnostics.py       # gradient_flow_report e activation_stats não invasivos
-│       ├── interop_pandas.py    # Adaptador opcional Pandas (DataFrameDataset, janelas temporais, relatórios)
-│       ├── interop_torch.py     # Adaptador opcional PyTorch (ponte Tensor/state_dict, paridade forward/backward, .pt)
+│       ├── interop_pandas.py    # Adaptador opcional Pandas (DataFramePreprocessor, DataFrameDataset, splits, séries multi-entidade, drift, fairness, leaderboard)
+│       ├── interop_torch.py     # Adaptador opcional PyTorch (tradutor bidirecional nn.Module + fusão LoRA/IA3, oráculos de paridade, TorchScript/ONNX, benchmark)
 │       └── data, datasets, transforms, training, experiment, reproducibility, models, text, tokenizers, metrics, distributions, flows, diffusion, quantization, explain, adversarial, profiler, plot, tune, export, viz, serialization, bench, __main__
 │
 ├── tests/
@@ -44,9 +44,9 @@
 │   ├── PROJECT_STRUCTURE.md     # Regras de organização e manutenção da árvore
 │   └── TUTORIAL.md              # Tutorial introdutório
 │
-├── examples/                    # 38 scripts autocontidos executáveis em CP1252 estrito
-├── projects/                    # 7 projetos de referência ponta a ponta (tabular, visão, séries, LM, RL, grafo GCN, anomalias AE)
-├── benchmarks/                  # Harnesses de medição e perfilamento
+├── examples/                    # 40 scripts autocontidos executáveis em CP1252 estrito
+├── projects/                    # 8 projetos de referência ponta a ponta (tabular, visão, séries, LM, RL, grafo GCN, anomalias AE, pipeline Pandas+PyTorch)
+├── benchmarks/                  # Harnesses de medição, perfilamento e comparação com PyTorch (compare_pytorch.py)
 ├── benchmark_data/              # Manifesto e corpus sintético opcional (fora de wheel/sdist)
 ├── tools/                       # Automação (dev, test_matrix, gen_api_ref, run_examples, check_dist, benchmark_corpus)
 ├── dist/                        # Wheel, sdist e checksums SHA-256
