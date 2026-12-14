@@ -59,6 +59,8 @@ MiniTorch — framework de deep learning do zero (estilo PyTorch), sobre NumPy.
 | `flow_matching` | módulo | ODEs neurais diferenciáveis e Conditional Flow Matching (Rectified Flow) sobre NumPy. |
 | `pinn` | módulo | Redes neurais informadas por física (PINNs), SIREN e propagação analítica de jatos. |
 | `timeseries` | módulo | Arquiteturas modernas, normalização reversível e métricas de séries temporais. |
+| `interop_pandas` | módulo | Interoperabilidade opcional com Pandas (DataFrames tabulares, séries e relatórios). |
+| `interop_torch` | módulo | Interoperabilidade opcional com PyTorch: ponte de tensores, pesos e paridade. |
 | `adversarial` | módulo | Ataques adversariais por gradiente e avaliação de robustez. |
 | `diffusion` | módulo | Modelos de difusão (DDPM, Ho et al., 2020) e amostragem DDIM (Song et al., 2021). |
 | `distributions` | módulo | Distribuições de probabilidade diferenciáveis (estilo ``torch.distributions``). |

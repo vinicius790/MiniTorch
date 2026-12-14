@@ -115,6 +115,7 @@ GROUPS: dict[str, tuple[str, ...]] = {
         "test_matrix_tool.py",
         "test_examples_runner.py",
         "test_expansion_optional_adapters.py",
+        "test_v11_interop_pandas_torch.py",
     ),
     "examples": ("test_examples.py",),
     "reference-projects": ("test_reference_projects.py", "test_v11_new_projects.py"),

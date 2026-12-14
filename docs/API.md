@@ -398,3 +398,4 @@ todos com `target=None` (classe prevista). `adversarial.fgsm(model, x, y, epsilo
 - **Avaliação, Drift e Equidade (`evaluation`):** `ndcg_score`, `mean_reciprocal_rank`, `brier_score`, `psi_score`, `wasserstein_1d`, `demographic_parity_difference`, `equalized_odds_difference`.
 - **Otimização Bayesiana (`bayes_opt`):** `SearchDimension`, `latin_hypercube_sample`, `GaussianProcessSurrogate`, `expected_improvement`, `upper_confidence_bound`, `probability_of_improvement`, `BayesianOptimizer`.
 - **Diagnóstico (`diagnostics`):** `gradient_flow_report`, `activation_stats`.
+- **Interoperabilidade opcional (`interop_pandas`, `interop_torch`):** `DataFrameDataset`, `timeseries_from_dataframe`, `history_to_dataframe`, `report_to_dataframe`; `to_torch_tensor`, `from_torch_tensor`, `export_state_dict_to_torch`, `load_torch_state_dict`, `verify_forward_backward_parity`, `save_torch_checkpoint`, `load_torch_checkpoint`.

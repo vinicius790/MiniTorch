@@ -55,6 +55,8 @@ Gerada por `tools/gen_api_ref.py` a partir das docstrings.
 - [`minitorch.pinn`](minitorch.pinn.md) — Redes informadas por física (SIREN, PINNNet e jatos)
 - [`minitorch.timeseries`](minitorch.timeseries.md) — Séries temporais (RevIN, NLinear, DLinear, PatchTST)
 - [`minitorch.bayes_opt`](minitorch.bayes_opt.md) — Otimização bayesiana com Processos Gaussianos
+- [`minitorch.interop_pandas`](minitorch.interop_pandas.md) — Interoperabilidade opcional com Pandas
+- [`minitorch.interop_torch`](minitorch.interop_torch.md) — Interoperabilidade opcional e paridade com PyTorch
 - [`minitorch.diagnostics`](minitorch.diagnostics.md) — Diagnóstico de modelos
 - [`minitorch.nn.peft`](minitorch.nn.peft.md) — Adaptadores PEFT (IA3, bottleneck)
 - [`minitorch.optim.modern`](minitorch.optim.modern.md) — Otimizadores modernos (Muon, Sophia, SignSGD)

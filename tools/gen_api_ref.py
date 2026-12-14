@@ -78,6 +78,8 @@ MODULES: List[Tuple[str, str]] = [
     ("minitorch.pinn", "Redes informadas por física (SIREN, PINNNet e jatos)"),
     ("minitorch.timeseries", "Séries temporais (RevIN, NLinear, DLinear, PatchTST)"),
     ("minitorch.bayes_opt", "Otimização bayesiana com Processos Gaussianos"),
+    ("minitorch.interop_pandas", "Interoperabilidade opcional com Pandas"),
+    ("minitorch.interop_torch", "Interoperabilidade opcional e paridade com PyTorch"),
     ("minitorch.diagnostics", "Diagnóstico de modelos"),
     ("minitorch.nn.peft", "Adaptadores PEFT (IA3, bottleneck)"),
     ("minitorch.optim.modern", "Otimizadores modernos (Muon, Sophia, SignSGD)"),

@@ -23,6 +23,8 @@
 │       ├── evaluation.py        # NDCG, MRR, Brier, PSI, Wasserstein-1D e métricas de equidade
 │       ├── bayes_opt.py         # LHS, GaussianProcessSurrogate (RBF/Matérn 5/2), EI/UCB/PI, BayesianOptimizer
 │       ├── diagnostics.py       # gradient_flow_report e activation_stats não invasivos
+│       ├── interop_pandas.py    # Adaptador opcional Pandas (DataFrameDataset, janelas temporais, relatórios)
+│       ├── interop_torch.py     # Adaptador opcional PyTorch (ponte Tensor/state_dict, paridade forward/backward, .pt)
 │       └── data, datasets, transforms, training, experiment, reproducibility, models, text, tokenizers, metrics, distributions, flows, diffusion, quantization, explain, adversarial, profiler, plot, tune, export, viz, serialization, bench, __main__
 │
 ├── tests/

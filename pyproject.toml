@@ -77,6 +77,16 @@ tokenizers = [
 gymnasium = [
     "gymnasium>=1.0,<2",
 ]
+pandas = [
+    "pandas>=2.0",
+]
+torch = [
+    "torch>=2.1",
+]
+interop = [
+    "pandas>=2.0",
+    "torch>=2.1",
+]
 
 [project.scripts]
 minitorch = "minitorch.__main__:main"

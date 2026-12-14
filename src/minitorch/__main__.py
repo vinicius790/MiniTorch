@@ -53,6 +53,8 @@ def _cmd_doctor(args: argparse.Namespace) -> int:
     report["optional_dependencies"] = {
         "tokenizers": importlib.util.find_spec("tokenizers") is not None,
         "gymnasium": importlib.util.find_spec("gymnasium") is not None,
+        "pandas": importlib.util.find_spec("pandas") is not None,
+        "torch": importlib.util.find_spec("torch") is not None,
         "hypothesis": importlib.util.find_spec("hypothesis") is not None,
         "ruff": importlib.util.find_spec("ruff") is not None,
         "mypy": importlib.util.find_spec("mypy") is not None,
