@@ -425,6 +425,15 @@ na fita:
   recursiva bidirecional de árvores `nn.Module` com fusão automática de `LoRALinear`
   e `IA3Linear`, oráculos de paridade forward/backward/otimizador, exportação
   TorchScript/ONNX e benchmark comparativo (`benchmarks/compare_pytorch.py`).
+- **Tríade unificada em todos os domínios (`interop_domains`, `interop_hub`):**
+  conecta `NumPy`, `Pandas` e `PyTorch` nos 15 domínios de DL do projeto — fita
+  autograd em DataFrame, grafos/nuvens 3D (`graph_from_dataframes`,
+  `pointcloud_dataframe_to_tensor`), preferências DPO/SimPO/ORPO, trajetórias
+  ODE/Flow Matching, solução e validação de jatos PINN contra dupla diferenciação
+  do PyTorch (`verify_pinn_jet_vs_torch_autograd`), previsão temporal, auditoria
+  de quantização `int8`, rollouts RL, auditoria conforme, `BayesianOptimizer`,
+  orquestrador `TriadSession` e tradutor estendido (`convert_extended_module_to_torch`,
+  `export_rl_policy_to_torch`).
 
 ## Comportamentos conhecidos (decididos e mantidos)
 

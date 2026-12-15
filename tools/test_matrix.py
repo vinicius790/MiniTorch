@@ -117,12 +117,15 @@ GROUPS: dict[str, tuple[str, ...]] = {
         "test_expansion_optional_adapters.py",
         "test_v11_interop_pandas.py",
         "test_v11_interop_torch.py",
+        "test_v12_interop_domains.py",
+        "test_v12_interop_hub.py",
     ),
     "examples": ("test_examples.py",),
     "reference-projects": (
         "test_reference_projects.py",
         "test_v11_new_projects.py",
         "test_v11_pandas_torch_project.py",
+        "test_v12_triad_workbench.py",
     ),
 }
 

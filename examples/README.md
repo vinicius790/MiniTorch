@@ -62,3 +62,4 @@ python -m minitorch train-mnist --model cnn --hidden 64 --epochs 3 --dtype float
 - `gymnasium_adapter.py` — execução do CartPole com a API moderna de cinco retornos.
 - `pandas_tabular_timeseries_demo.py` — `DataFramePreprocessor`, `split_dataframe`, `FTTransformer`, painéis temporais multi-entidade, drift e fairness.
 - `pytorch_bridge_parity_demo.py` — tradução bidirecional MiniTorch↔PyTorch com fusão LoRA, oráculos de paridade e benchmark comparativo.
+- `triad_numpy_pandas_pytorch_demo.py` — demonstração integrada da tríade NumPy↔Pandas↔PyTorch cobrindo os 15 domínios (`TriadSession`, `interop_domains` e `interop_hub`).

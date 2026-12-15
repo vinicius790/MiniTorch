@@ -12,7 +12,7 @@ EXAMPLES = sorted((ROOT / "examples").glob("*.py"))
 
 
 def test_examples_exist_and_define_entrypoints():
-    assert len(EXAMPLES) == 40
+    assert len(EXAMPLES) == 41
     for path in EXAMPLES:
         source = path.read_text(encoding="utf-8")
         assert 'if __name__ == "__main__"' in source, f"{path.name} não tem entrypoint"

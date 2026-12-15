@@ -34,6 +34,7 @@
 21. [Projetos de referência e fluxos completos](guias/21-projetos-de-referencia-e-fluxos-completos.md)
 22. [Expansões avançadas (v11)](guias/22-novos-modulos-v11.md)
 23. [Interoperabilidade com Pandas e PyTorch](guias/23-interoperabilidade-pandas-e-pytorch.md)
+24. [Tríade NumPy, Pandas e PyTorch em todos os domínios](guias/24-triade-numpy-pandas-pytorch-todos-dominios.md)
 
 ## Consultar
 

@@ -57,6 +57,8 @@ Gerada por `tools/gen_api_ref.py` a partir das docstrings.
 - [`minitorch.bayes_opt`](minitorch.bayes_opt.md) — Otimização bayesiana com Processos Gaussianos
 - [`minitorch.interop_pandas`](minitorch.interop_pandas.md) — Interoperabilidade opcional com Pandas
 - [`minitorch.interop_torch`](minitorch.interop_torch.md) — Interoperabilidade opcional e paridade com PyTorch
+- [`minitorch.interop_domains`](minitorch.interop_domains.md) — Pontes da tríade NumPy-Pandas-PyTorch nos 15 domínios de DL
+- [`minitorch.interop_hub`](minitorch.interop_hub.md) — Orquestrador TriadSession e tradutor estendido para PyTorch
 - [`minitorch.diagnostics`](minitorch.diagnostics.md) — Diagnóstico de modelos
 - [`minitorch.nn.peft`](minitorch.nn.peft.md) — Adaptadores PEFT (IA3, bottleneck)
 - [`minitorch.optim.modern`](minitorch.optim.modern.md) — Otimizadores modernos (Muon, Sophia, SignSGD)

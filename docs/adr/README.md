@@ -35,6 +35,7 @@ critérios de aceitação e plano de migração/rollback.
 | [ADR-0027](0027-organizacao-da-arvore.md) | Aprovado | Separar runtime, testes, documentação histórica e artefatos gerados sem alterar a API pública. |
 | [ADR-0028](0028-expansao-v11.md) | Aprovado | Expansão modular avançada (v11) preservando o núcleo NumPy, sem novas dependências obrigatórias. |
 | [ADR-0029](0029-interoperabilidade-opcional-pandas-pytorch.md) | Aprovado | Adaptadores opcionais com importação tardia para Pandas e PyTorch (`interop_pandas` e `interop_torch`). |
+| [ADR-0030](0030-triade-unificada-numpy-pandas-pytorch.md) | Aprovado | Tríade unificada NumPy-Pandas-PyTorch nos 15 domínios de Deep Learning (`interop_domains` e `interop_hub`). |
 
 ## Como propor uma nova decisão
 

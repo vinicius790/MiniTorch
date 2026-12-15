@@ -25,6 +25,8 @@
 │       ├── diagnostics.py       # gradient_flow_report e activation_stats não invasivos
 │       ├── interop_pandas.py    # Adaptador opcional Pandas (DataFramePreprocessor, DataFrameDataset, splits, séries multi-entidade, drift, fairness, leaderboard)
 │       ├── interop_torch.py     # Adaptador opcional PyTorch (tradutor bidirecional nn.Module + fusão LoRA/IA3, oráculos de paridade, TorchScript/ONNX, benchmark)
+│       ├── interop_domains.py   # Pontes da tríade NumPy-Pandas-PyTorch nos 15 domínios (Autograd, LLM/DPO, Visão, Grafos/EGNN, ODE/PINN, Séries, Optim, int8, RL, Conforme, BayesOpt)
+│       ├── interop_hub.py       # TriadSession, ecosystem_capabilities, predictions_to_dataframe, convert_extended_module_to_torch e export_rl_policy_to_torch
 │       └── data, datasets, transforms, training, experiment, reproducibility, models, text, tokenizers, metrics, distributions, flows, diffusion, quantization, explain, adversarial, profiler, plot, tune, export, viz, serialization, bench, __main__
 │
 ├── tests/
@@ -33,9 +35,9 @@
 │   └── test_*.py                # Matriz completa determinística (inclui 17 suítes test_v11_*.py)
 │
 ├── docs/
-│   ├── adr/                     # 28 registros de decisões arquiteturais (ADR-0001..0028)
+│   ├── adr/                     # 30 registros de decisões arquiteturais (ADR-0001..0030)
 │   ├── benchmarks/              # Protocolos e baselines
-│   ├── guias/                   # 22 guias didáticos executáveis (01..22)
+│   ├── guias/                   # 24 guias didáticos executáveis (01..24)
 │   ├── historico/               # Snapshots, planos, relatórios e manifestos preservados
 │   ├── planos/                  # Planos técnicos ativos
 │   ├── referencia/              # Referência completa da API gerada das docstrings
@@ -44,8 +46,8 @@
 │   ├── PROJECT_STRUCTURE.md     # Regras de organização e manutenção da árvore
 │   └── TUTORIAL.md              # Tutorial introdutório
 │
-├── examples/                    # 40 scripts autocontidos executáveis em CP1252 estrito
-├── projects/                    # 8 projetos de referência ponta a ponta (tabular, visão, séries, LM, RL, grafo GCN, anomalias AE, pipeline Pandas+PyTorch)
+├── examples/                    # 41 scripts autocontidos executáveis em CP1252 estrito
+├── projects/                    # 9 projetos de referência ponta a ponta (tabular, visão, séries, LM, RL, grafo GCN, anomalias AE, pipeline Pandas+PyTorch, bancada tríade multi-domínio)
 ├── benchmarks/                  # Harnesses de medição, perfilamento e comparação com PyTorch (compare_pytorch.py)
 ├── benchmark_data/              # Manifesto e corpus sintético opcional (fora de wheel/sdist)
 ├── tools/                       # Automação (dev, test_matrix, gen_api_ref, run_examples, check_dist, benchmark_corpus)

@@ -21,6 +21,7 @@ Esta pasta contém projetos completos e executáveis, não apenas fragmentos de 
 | `graph_node_classification` | Classificação semi-supervisionada de nós | grafo sintético, GCNConv, baseline MLP | `python projects/graph_node_classification/train.py` |
 | `anomaly_autoencoder` | Detecção não supervisionada de anomalias | Autoencoder, limiar por quantil, ROC-AUC | `python projects/anomaly_autoencoder/train.py` |
 | `pandas_torch_tabular_pipeline` | Pipeline tabular calibrado + ponte Pandas/PyTorch | FTTransformer, TemperatureScaler, Conformal, Drift, ponte PyTorch | `python projects/pandas_torch_tabular_pipeline/train.py` |
+| `triad_multidomain_workbench` | Bancada unificada nos domínios da tríade | TriadSession, FTTransformer, DLinear/RevIN, GCN/EGNN, PINN+BayesOpt, DPO+PPO | `python projects/triad_multidomain_workbench/train.py` |
 
 ## Instalação e execução
 
