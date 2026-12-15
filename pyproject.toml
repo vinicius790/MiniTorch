@@ -54,7 +54,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "numpy>=1.24",
+    "numpy>=2.4.6",
 ]
 
 [project.optional-dependencies]
