@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77.0.3", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -60,32 +60,32 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest>=9.2,<10",
-    "pytest-cov>=7.0,<8",
-    "coverage>=7.17.5,<8",
-    "ruff==0.17.6",
-    "hypothesis==6.170.17",
+    "pytest-cov>=7.1.0,<8",
+    "coverage>=7.18.0,<8",
+    "ruff==0.17.7",
+    "hypothesis==6.173.2",
     "pyperf==2.11.0",
     "mypy==2.4.1",
-    "build>=1.2,<2",
+    "build>=1.6.1,<2",
 ]
 security = [
     "pip-audit==2.10.1",
 ]
 tokenizers = [
-    "tokenizers>=0.21,<1",
+    "tokenizers>=0.23.3,<1",
 ]
 gymnasium = [
-    "gymnasium>=1.0,<2",
+    "gymnasium>=1.4.0,<2",
 ]
 pandas = [
-    "pandas>=2.0",
+    "pandas>=3.1.2",
 ]
 torch = [
-    "torch>=2.1",
+    "torch>=2.15.0",
 ]
 interop = [
-    "pandas>=2.0",
-    "torch>=2.1",
+    "pandas>=3.1.2",
+    "torch>=2.15.0",
 ]
 
 [project.scripts]
